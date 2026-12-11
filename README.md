@@ -4,7 +4,9 @@
 
 ## 閱讀
 
-用瀏覽器直接開 `documentation/` 裡的 HTML。頁面是單一檔案，不需要伺服器。
+線上版：<https://zhangenyao.github.io/.kserve/>。main 上的 `documentation/*.html` 有變更時，`.github/workflows/pages.yml` 會自動重新發佈。
+
+在本機閱讀時，用瀏覽器直接開 `documentation/` 裡的 HTML。頁面是單一檔案，不需要伺服器。
 
 ## 追上游的流程
 
