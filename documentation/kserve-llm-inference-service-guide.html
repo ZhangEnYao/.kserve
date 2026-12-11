@@ -15,257 +15,257 @@
    COLOUR plum-black ground, near-white ink, rose for the moving request and failures, dusk for infrastructure
    TYPE Inter Tight 300 for titles, Inter with Noto Sans TC for text
    LAYOUT laptop: title beside conclusion, each figure wide with its steps beside it; phone: title, figure, steps */
-:root{color-scheme:dark;--bg:#1a0f1f;--ink:#f7eef8;--mut:#cbbbd5;--dim:#9d8ca8;--dusk:#8f7aa8;--rose:#ff8fa3;--pink:#ffc6cf;--line:#46364f;--pan:#22152a;--pan2:#2d1e36;--hl:#3f2233}
+:root{color-scheme:dark;--background:#1a0f1f;--ink:#f7eef8;--muted:#cbbbd5;--dim:#9d8ca8;--dusk:#8f7aa8;--rose:#ff8fa3;--pink:#ffc6cf;--line:#46364f;--panel:#22152a;--panel-raised:#2d1e36;--highlight:#3f2233}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{background:var(--bg);scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+html{background:var(--background);scroll-padding-top:72px}
+body{margin:0;background:var(--background);color:var(--ink);font:16.5px/1.75 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 h1,h2,h3,h4{font-family:"Inter Tight","Noto Sans TC",system-ui,sans-serif;margin:0;letter-spacing:-.01em}
 h1{font-weight:300;font-size:clamp(34px,4.6vw,52px);line-height:1.1;text-wrap:balance}
 h2{font-weight:500;font-size:clamp(23px,2.5vw,30px);line-height:1.3;text-wrap:balance;margin:0 0 14px;max-width:32em}
 h3{font-weight:600;font-size:17px;margin:34px 0 10px}
-h4{font-weight:600;font-size:15px;margin:0 0 10px;color:var(--mut)}
+h4{font-weight:600;font-size:15px;margin:0 0 10px;color:var(--muted)}
 p{margin:0 0 14px;max-width:72ch}
 ul,ol{max-width:74ch;padding-left:1.3em}
 li{margin:5px 0}
 a{color:var(--pink)}
-code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em}
+code,.monospace{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em}
 code{color:var(--pink);overflow-wrap:anywhere}
 .band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 section.band{border-top:1px solid var(--line)}
-.hd{display:grid;gap:16px 56px;align-items:end;margin-bottom:22px}
-@media(min-width:900px){.hd{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+.header-grid{display:grid;gap:16px 56px;align-items:end;margin-bottom:22px}
+@media(min-width:900px){.header-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
 .big{font-size:17.5px}
-.meta{font-size:14px;color:var(--dim);margin:0}
-nav.toc{border-block:1px solid var(--line);background:var(--bg)}
-nav.toc .scroll{display:flex;gap:2px;overflow-x:auto;padding:4px max(5vw,16px);scrollbar-width:thin}
-nav.toc a{flex:none;color:var(--mut);text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:8px;font-size:14.5px}
-nav.toc a:hover{color:var(--ink);background:var(--pan)}
-@media(min-width:900px){nav.toc{position:sticky;top:0;z-index:9}}
-.fx{display:grid;gap:22px 32px;grid-template-columns:minmax(0,1fr);margin-top:16px;align-items:start}
-@media(min-width:900px){.fx{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
+.metadata{font-size:14px;color:var(--dim);margin:0}
+nav.table-of-contents{border-block:1px solid var(--line);background:var(--background)}
+nav.table-of-contents .scroll{display:flex;gap:2px;overflow-x:auto;padding:4px max(5vw,16px);scrollbar-width:thin}
+nav.table-of-contents a{flex:none;color:var(--muted);text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:8px;font-size:14.5px}
+nav.table-of-contents a:hover{color:var(--ink);background:var(--panel)}
+@media(min-width:900px){nav.table-of-contents{position:sticky;top:0;z-index:9}}
+.figure-grid{display:grid;gap:22px 32px;grid-template-columns:minmax(0,1fr);margin-top:16px;align-items:start}
+@media(min-width:900px){.figure-grid{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
 .two{display:grid;gap:22px 40px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:800px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.sv{overflow-x:auto;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:10px}
-.sv svg{display:block;width:100%;height:auto;min-width:620px}
-.cap{font-size:14px;color:var(--dim);margin:10px 2px 0}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.svg-frame{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px}
+.svg-frame svg{display:block;width:100%;height:auto;min-width:620px}
+.caption{font-size:14px;color:var(--dim);margin:10px 2px 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
 button{font:inherit}
-.ctl button,.seg button{font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
-.ctl button:hover,.seg button:hover{border-color:var(--dusk)}
-.ctl [data-a=play]{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600;min-width:84px}
-.seg button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600}
+.controls button,.segmented-control button{font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.controls button:hover,.segmented-control button:hover{border-color:var(--dusk)}
+.controls [data-action=play]{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600;min-width:84px}
+.segmented-control button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600}
 button:focus-visible,li:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
-.stw{position:relative}
-.run{position:absolute;left:0;right:0;top:0;height:0;border-radius:10px;background:var(--pan2);transition:top .45s ease,height .45s ease;pointer-events:none}
-ol.steps{list-style:none;margin:0;padding:0;position:relative;max-width:none;counter-reset:s}
+.steps-wrap{position:relative}
+.run{position:absolute;left:0;right:0;top:0;height:0;border-radius:10px;background:var(--panel-raised);transition:top .45s ease,height .45s ease;pointer-events:none}
+ol.steps{list-style:none;margin:0;padding:0;position:relative;max-width:none;counter-reset:step}
 ol.steps::before{content:"";position:absolute;left:16px;top:20px;bottom:20px;width:2px;background:var(--line)}
-ol.steps>li{position:relative;counter-increment:s;padding:8px 10px 10px 48px;margin:0;border-radius:10px;color:var(--mut);cursor:pointer;font-size:15px;line-height:1.6}
-ol.steps>li::before{content:counter(s);position:absolute;left:3px;top:9px;width:28px;height:28px;border-radius:50%;background:var(--bg);border:2px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--mut);transition:background .3s,border-color .3s,color .3s}
+ol.steps>li{position:relative;counter-increment:step;padding:8px 10px 10px 48px;margin:0;border-radius:10px;color:var(--muted);cursor:pointer;font-size:15px;line-height:1.6}
+ol.steps>li::before{content:counter(step);position:absolute;left:3px;top:9px;width:28px;height:28px;border-radius:50%;background:var(--background);border:2px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--muted);transition:background .3s,border-color .3s,color .3s}
 ol.steps>li b{display:block;color:var(--ink);font-weight:600;font-size:15.5px}
 ol.steps>li.on{color:var(--ink)}
 ol.steps>li.on::before{background:var(--rose);border-color:var(--rose);color:#1a0f1f}
 svg text{font-family:Inter,"Noto Sans TC",sans-serif}
-.bx{fill:var(--pan2);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
-.bx.hl{fill:var(--hl);stroke:var(--rose)}
-.fr{fill:none;stroke:var(--dusk);stroke-width:1.4;stroke-dasharray:6 6;transition:stroke .35s}
-.fr.hl{stroke:var(--rose)}
-.ln{fill:none;stroke:var(--line);stroke-width:2.2;transition:stroke .35s}
-.ln.hl{stroke:var(--rose)}
-.ds{stroke-dasharray:5 6}
-.t1{fill:var(--ink);font-size:16px;font-weight:600}
-.t2{fill:var(--mut);font-size:13px}
-.t3{fill:var(--dim);font-size:12.5px}
-.lb{fill:var(--mut);font-size:12.5px;paint-order:stroke;stroke:var(--pan);stroke-width:5px}
-.tk{opacity:0;transition:opacity .3s}
-.tk .h{fill:var(--rose);opacity:.28}
-.tk .c{fill:var(--rose)}
-.kv rect{fill:var(--pink)}
-.b0{fill:var(--line)}
-.b1{fill:var(--dusk);transform-box:fill-box;transform-origin:left center;transition:transform .7s ease}
-.sc{fill:var(--rose);font-size:13px;font-weight:600;opacity:0;transition:opacity .4s}
-.sc.on{opacity:1}
+.box{fill:var(--panel-raised);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
+.box.highlight{fill:var(--highlight);stroke:var(--rose)}
+.frame{fill:none;stroke:var(--dusk);stroke-width:1.4;stroke-dasharray:6 6;transition:stroke .35s}
+.frame.highlight{stroke:var(--rose)}
+.connector{fill:none;stroke:var(--line);stroke-width:2.2;transition:stroke .35s}
+.connector.highlight{stroke:var(--rose)}
+.dashed{stroke-dasharray:5 6}
+.text-primary{fill:var(--ink);font-size:16px;font-weight:600}
+.text-secondary{fill:var(--muted);font-size:13px}
+.text-tertiary{fill:var(--dim);font-size:12.5px}
+.edge-label{fill:var(--muted);font-size:12.5px;paint-order:stroke;stroke:var(--panel);stroke-width:5px}
+.token{opacity:0;transition:opacity .3s}
+.token .halo{fill:var(--rose);opacity:.28}
+.token .core{fill:var(--rose)}
+.key-value-blocks rect{fill:var(--pink)}
+.bar-track{fill:var(--line)}
+.bar-fill{fill:var(--dusk);transform-box:fill-box;transform-origin:left center;transition:transform .7s ease}
+.score{fill:var(--rose);font-size:13px;font-weight:600;opacity:0;transition:opacity .4s}
+.score.on{opacity:1}
 .dot{fill:var(--rose)}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 10px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
-thead th{font-weight:600;color:var(--mut);font-size:14px;border-bottom-color:var(--dusk)}
+thead th{font-weight:600;color:var(--muted);font-size:14px;border-bottom-color:var(--dusk)}
 tbody th{font-weight:600}
-.na{color:var(--dim)}
-#mg{min-width:860px;font-size:14px}
-#mg .lc{opacity:.3;transition:opacity .5s}
-#mg .lc.vis{opacity:1}
-#mg .res{background:var(--pan);min-width:190px}
-.src{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;font-size:12px;font-weight:700;color:#1a0f1f;margin-right:5px;vertical-align:1px}
-.s0{background:#b9a9c6}.s1{background:var(--dusk)}.s2{background:var(--pink)}.s3{background:var(--rose)}
+.not-applicable{color:var(--dim)}
+#merge-table{min-width:860px;font-size:14px}
+#merge-table .layer-cell{opacity:.3;transition:opacity .5s}
+#merge-table .layer-cell.visible{opacity:1}
+#merge-table .result{background:var(--panel);min-width:190px}
+.source{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;font-size:12px;font-weight:700;color:#1a0f1f;margin-right:5px;vertical-align:1px}
+.source-0{background:#b9a9c6}.source-1{background:var(--dusk)}.source-2{background:var(--pink)}.source-3{background:var(--rose)}
 .flash{animation:flash 1.1s ease-out}
 @keyframes flash{0%{box-shadow:inset 0 0 0 2px var(--rose)}100%{box-shadow:inset 0 0 0 2px transparent}}
-.nt{display:block;font-size:13px;color:var(--rose)}
-pre.y{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;color:var(--mut);margin:12px 0 0;white-space:pre}
-#mgst{opacity:.45;transition:opacity .5s,border-color .5s}
-#mgst.show{opacity:1;border-color:var(--rose)}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
-.tg{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:760px){.tg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(min-width:1100px){.tg{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}}
+.override-note{display:block;font-size:13px;color:var(--rose)}
+pre.yaml{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;color:var(--muted);margin:12px 0 0;white-space:pre}
+#merge-status{opacity:.45;transition:opacity .5s,border-color .5s}
+#merge-status.show{opacity:1;border-color:var(--rose)}
+.segmented-control{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.topology-grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.topology-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(min-width:1100px){.topology-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}}
 .chips{display:grid;gap:8px}
-.chip{display:grid;gap:1px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan2);transition:opacity .45s,border-color .45s,background .45s}
-.chip .k{font-size:12.5px;color:var(--mut)}
-.chip .n{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+.chip{display:grid;gap:1px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel-raised);transition:opacity .45s,border-color .45s,background .45s}
+.chip .kind{font-size:12.5px;color:var(--muted)}
+.chip .name{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
 .chip.off{opacity:.3;background:transparent;border-style:dashed}
 .chip.in{border-color:var(--rose);animation:pop .7s ease-out}
 .chip.out{border-color:var(--rose)}
-.chip.out .n{text-decoration:line-through;text-decoration-color:var(--rose)}
+.chip.out .name{text-decoration:line-through;text-decoration-color:var(--rose)}
 @keyframes pop{0%{transform:scale(.94);opacity:.2}60%{transform:scale(1.02);opacity:1}100%{transform:none;opacity:1}}
-.log{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:14px}
-#tlog{list-style:none;margin:0;padding:0;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;max-width:none}
-#tlog li{padding:5px 0;margin:0;border-bottom:1px solid var(--line);animation:pop .4s ease-out;overflow-wrap:anywhere}
-.ev{display:inline-block;min-width:66px;font-weight:700}
-.ev.c{color:var(--pink)}.ev.d{color:var(--rose)}
-.note{font-size:15px;color:var(--mut);margin:14px 0 0;max-width:none}
-.pod{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
-.ph{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-size:14px}
+.log{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+#topology-log{list-style:none;margin:0;padding:0;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;max-width:none}
+#topology-log li{padding:5px 0;margin:0;border-bottom:1px solid var(--line);animation:pop .4s ease-out;overflow-wrap:anywhere}
+.event{display:inline-block;min-width:66px;font-weight:700}
+.event.created{color:var(--pink)}.event.deleted{color:var(--rose)}
+.note{font-size:15px;color:var(--muted);margin:14px 0 0;max-width:none}
+.pod{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.pod-row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-size:14px}
 .pill{display:inline-block;padding:2px 12px;border-radius:999px;border:1px solid var(--line);font-size:13px;white-space:nowrap}
-.pill.r{border-color:var(--rose);color:#1a0f1f;background:var(--rose);font-weight:600}
-.ctr{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--pan2)}
-.ctr .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:14px}
-.ctr .row span:last-child{color:var(--mut)}
+.pill.ready{border-color:var(--rose);color:#1a0f1f;background:var(--rose);font-weight:600}
+.container{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--panel-raised)}
+.container .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:14px}
+.container .row span:last-child{color:var(--muted)}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}
 .bar i{display:block;height:100%;background:var(--rose);transform-origin:left;transform:scaleX(0);transition:transform 2.2s ease}
-pre.lg{margin:8px 0 0;min-height:6.4em;font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--mut);white-space:pre-wrap;overflow-wrap:anywhere}
-.conds{display:flex;flex-wrap:wrap;gap:8px}
-.cd{padding:6px 10px;border-radius:8px;border:1px dashed var(--line);font-size:13.5px;color:var(--mut);transition:background .4s,border-color .4s,color .4s}
-.cd.t{border:1px solid var(--pink);color:var(--ink);background:var(--hl)}
-.cd small{margin-left:6px;font-size:12.5px;color:var(--pink)}
-.shelf{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:12px}
-.er{display:flex;flex-wrap:wrap;gap:8px;opacity:.22;transition:opacity .5s}
-.er.vis{opacity:1}
-.er.new .ob{animation:pop .7s ease-out}
-.rl{flex-basis:100%;font-size:12.5px;color:var(--dim)}
-.ob{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--pan2);font-size:13px;flex:1 1 190px}
-.ob .k{display:block;color:var(--mut);font-size:12.5px}
-.ob .n{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
-.ob.opt{border-style:dashed}
-.pri{list-style:none;margin:8px 0 0;padding:0;font-size:13px;max-width:none}
-.pri li{padding:3px 8px;margin:2px 0;border-radius:6px;color:var(--dim);transition:background .3s,color .3s}
-.pri li.chk{color:var(--ink);background:var(--hl)}
-.pri li.hit{color:#1a0f1f;background:var(--rose)}
+pre.log-output{margin:8px 0 0;min-height:6.4em;font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+.conditions{display:flex;flex-wrap:wrap;gap:8px}
+.condition{padding:6px 10px;border-radius:8px;border:1px dashed var(--line);font-size:13.5px;color:var(--muted);transition:background .4s,border-color .4s,color .4s}
+.condition.true{border:1px solid var(--pink);color:var(--ink);background:var(--highlight)}
+.condition small{margin-left:6px;font-size:12.5px;color:var(--pink)}
+.shelf{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:12px}
+.shelf-row{display:flex;flex-wrap:wrap;gap:8px;opacity:.22;transition:opacity .5s}
+.shelf-row.visible{opacity:1}
+.shelf-row.new .object{animation:pop .7s ease-out}
+.row-label{flex-basis:100%;font-size:12.5px;color:var(--dim)}
+.object{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--panel-raised);font-size:13px;flex:1 1 190px}
+.object .kind{display:block;color:var(--muted);font-size:12.5px}
+.object .name{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+.object.optional{border-style:dashed}
+.priority-list{list-style:none;margin:8px 0 0;padding:0;font-size:13px;max-width:none}
+.priority-list li{padding:3px 8px;margin:2px 0;border-radius:6px;color:var(--dim);transition:background .3s,color .3s}
+.priority-list li.checking{color:var(--ink);background:var(--highlight)}
+.priority-list li.hit{color:#1a0f1f;background:var(--rose)}
 .pods{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.pd{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;transition:opacity .6s,border-color .4s}
-.pd.term{opacity:.4;text-decoration:line-through}
-.pd.hide{opacity:0}
-.pd.up{border-color:var(--rose)}
+.pod-chip{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;transition:opacity .6s,border-color .4s}
+.pod-chip.terminating{opacity:.4;text-decoration:line-through}
+.pod-chip.hide{opacity:0}
+.pod-chip.up{border-color:var(--rose)}
 .tree{display:grid;gap:14px}
-.nd{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--pan2);font-size:14.5px;color:var(--ink);transition:border-color .35s,background .35s,opacity .35s}
-.nd .s{font-size:13px;color:var(--dim)}
-.nd.t{border-color:#8a6f86}
-.nd.t .s{color:var(--pink)}
-.nd.f{border-color:var(--rose);background:var(--hl)}
-.nd.f .s{color:var(--rose)}
-.nd.u{opacity:.55;border-style:dashed}
-.nd .r{flex-basis:100%;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--rose);overflow-wrap:anywhere}
-.nd .r:empty{display:none}
+.tree-node{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--panel-raised);font-size:14.5px;color:var(--ink);transition:border-color .35s,background .35s,opacity .35s}
+.tree-node .status{font-size:13px;color:var(--dim)}
+.tree-node.true{border-color:#8a6f86}
+.tree-node.true .status{color:var(--pink)}
+.tree-node.false{border-color:var(--rose);background:var(--highlight)}
+.tree-node.false .status{color:var(--rose)}
+.tree-node.unset{opacity:.55;border-style:dashed}
+.tree-node .reason{flex-basis:100%;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--rose);overflow-wrap:anywhere}
+.tree-node .reason:empty{display:none}
 .root{font-size:17px}
 .kids{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);padding-left:16px;border-left:2px solid var(--line)}
 @media(min-width:760px){.kids{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.lv{display:grid;gap:6px;margin-top:8px;padding-left:14px;border-left:2px solid var(--line)}
-button.nd{width:100%;text-align:left;cursor:pointer;min-height:44px}
-button.nd:hover{border-color:var(--dusk)}
+.leaves{display:grid;gap:6px;margin-top:8px;padding-left:14px;border-left:2px solid var(--line)}
+button.tree-node{width:100%;text-align:left;cursor:pointer;min-height:44px}
+button.tree-node:hover{border-color:var(--dusk)}
 .ping{animation:ping .8s ease-out}
 @keyframes ping{0%{box-shadow:0 0 0 0 var(--rose)}100%{box-shadow:0 0 0 10px transparent}}
-.why{font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere;margin-top:14px}
-.rgc{display:grid;gap:10px 16px;grid-template-columns:minmax(0,1fr);margin-top:12px}
-@media(min-width:700px){.rgc{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.rgc .cell{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--pan)}
-.rgc label{display:block;font-size:14px;color:var(--mut)}
+.why{font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere;margin-top:14px}
+.routing-group-controls{display:grid;gap:10px 16px;grid-template-columns:minmax(0,1fr);margin-top:12px}
+@media(min-width:700px){.routing-group-controls{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.routing-group-controls .cell{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--panel)}
+.routing-group-controls label{display:block;font-size:14px;color:var(--muted)}
 input[type=range]{width:100%;accent-color:var(--rose);min-height:44px;margin:0}
-.ck{display:flex;align-items:center;gap:8px;min-height:40px;font-size:14px;color:var(--mut)}
-.ck input{width:20px;height:20px;accent-color:var(--rose);margin:0}
-.kvw{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:14px}
-.tier .th{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-size:14px;margin-bottom:6px}
-.tier .th span:last-child{color:var(--mut);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+.checkbox-label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:14px;color:var(--muted)}
+.checkbox-label input{width:20px;height:20px;accent-color:var(--rose);margin:0}
+.key-value-cache-panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:14px}
+.tier .tier-header{display:flex;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-size:14px;margin-bottom:6px}
+.tier .tier-header span:last-child{color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
 .slots{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
-.sl{height:34px;border-radius:6px;border:1px dashed var(--line);display:grid;place-items:center;font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.sl.b{border:1px solid transparent;background:var(--dusk);color:#1a0f1f;font-weight:700}
-.tier.c .sl.b{background:#b9a9c6}
-.tier.d .sl.b{background:var(--pink)}
-.sl.nw{animation:pop .6s ease-out}
-.sl.gone{background:transparent;border:1px dashed var(--rose);color:var(--rose);text-decoration:line-through}
-.sl.hit{outline:3px solid var(--rose);outline-offset:-3px}
-.evc{font-size:13.5px;color:var(--rose);min-height:1.6em;margin:0}
+.slot{height:34px;border-radius:6px;border:1px dashed var(--line);display:grid;place-items:center;font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.slot.filled{border:1px solid transparent;background:var(--dusk);color:#1a0f1f;font-weight:700}
+.tier.cpu .slot.filled{background:#b9a9c6}
+.tier.disk .slot.filled{background:var(--pink)}
+.slot.new{animation:pop .6s ease-out}
+.slot.gone{background:transparent;border:1px dashed var(--rose);color:var(--rose);text-decoration:line-through}
+.slot.hit{outline:3px solid var(--rose);outline-offset:-3px}
+.event-caption{font-size:13.5px;color:var(--rose);min-height:1.6em;margin:0}
 .gap li{margin:12px 0}
 footer{color:var(--dim);font-size:14px}
-@media(max-width:600px){table{font-size:13.5px}th,td{padding:7px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td,.stack th{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--dim)}}
+@media(max-width:600px){table{font-size:13.5px}th,td{padding:7px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td,.stack th{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-label);display:block;font-size:12.5px;color:var(--dim)}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>new MutationObserver(()=>{for(const cell of document.querySelectorAll('.stack td:not([data-label])')){let column=0,previous=cell;while(previous=previous.previousElementSibling)column+=previous.colSpan;cell.dataset.label=cell.closest('table').rows[0].cells[column]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
 <header class="band" id="top">
 <div class="wrap">
-  <div class="hd">
+  <div class="header-grid">
     <h1>KServe LLMInferenceService 架構導覽</h1>
     <div>
       <p class="big">一個 LLMInferenceService 會展開成三組資源：vLLM 工作負載、EPP 排程器、Gateway 路由。控制器幾乎不寫死容器規格，而是把出廠 preset、團隊設定與服務 spec 層層合併，再在每一輪 reconcile 把所有可能的子資源重算一次：該有的建立或更新，不該有的刪除。</p>
-      <p class="meta">依 kserve master（commit 0b5028f7b）的程式碼整理。範例服務名稱為 qwen3、namespace 為 demo，圖中數值為示意。每張動畫都能播放、暫停，或直接點選步驟。</p>
+      <p class="metadata">依 kserve master（commit 0b5028f7b）的程式碼整理。範例服務名稱為 qwen3、namespace 為 demo，圖中數值為示意。每張動畫都能播放、暫停，或直接點選步驟。</p>
     </div>
   </div>
 
-  <div class="fx" id="f-flow">
+  <div class="figure-grid" id="figure-flow">
     <figure style="margin:0">
-      <div class="sv">
+      <div class="svg-frame">
       <svg viewBox="0 0 960 400" role="img" aria-label="請求從 Client 進入 Gateway，Gateway 以 ext-proc 詢問 EPP，EPP 從 InferencePool 的三個 vLLM pod 中挑出 pod-b，Gateway 再把請求轉發給 pod-b">
-        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f7aa8"/></marker></defs>
-        <path id="fl-1" class="ln" d="M130 200H200"/>
-        <path id="fl-2" class="ln ds" d="M275 150C275 90 330 75 400 75"/>
-        <path id="fl-4" class="ln" d="M350 200C480 200 560 224 696 224"/>
-        <path class="ln ds" d="M680 56H624" marker-end="url(#ah)"/>
-        <text class="lb" x="266" y="100" text-anchor="end">ext-proc gRPC</text>
-        <text class="lb" x="520" y="194" text-anchor="middle">轉發到 pod :8000</text>
-        <rect id="fb-client" class="bx" x="20" y="170" width="110" height="60" rx="10"/>
-        <text class="t1" x="75" y="206" text-anchor="middle">Client</text>
-        <rect id="fb-gw" class="bx" x="200" y="150" width="150" height="100" rx="12"/>
-        <text class="t1" x="275" y="186" text-anchor="middle">Gateway</text>
-        <text class="t2" x="275" y="208" text-anchor="middle">HTTPRoute 比對</text>
-        <text class="t3" x="275" y="230" text-anchor="middle">qwen3-kserve-route</text>
-        <rect id="fb-epp" class="bx" x="400" y="20" width="222" height="110" rx="12"/>
-        <text class="t1" x="511" y="50" text-anchor="middle">EPP（排程器）</text>
-        <text class="t3" x="511" y="72" text-anchor="middle">qwen3-epp-service:9002</text>
-        <text id="f-st" class="t2" x="511" y="106" text-anchor="middle">等待請求</text>
-        <rect class="fr" x="680" y="26" width="270" height="352" rx="14"/>
-        <text class="t1" x="696" y="52">InferencePool</text>
-        <text class="t3" x="696" y="71">endpointPickerRef → EPP</text>
-        <rect id="fb-pa" class="bx" x="696" y="82" width="238" height="84" rx="10"/>
-        <text class="t1" x="712" y="108">vLLM pod-a</text>
-        <text class="sc" x="920" y="108" text-anchor="end">分數 0.42</text>
-        <text class="t3" x="712" y="134">prefix 命中</text>
-        <rect class="b0" x="800" y="125" width="118" height="9" rx="4"/><rect id="fp-a" class="b1" x="800" y="125" width="118" height="9" rx="4"/>
-        <text class="t3" x="712" y="156">在途負載</text>
-        <rect class="b0" x="800" y="147" width="118" height="9" rx="4"/><rect id="fq-a" class="b1" x="800" y="147" width="118" height="9" rx="4"/>
-        <rect id="fb-pb" class="bx" x="696" y="182" width="238" height="84" rx="10"/>
-        <text class="t1" x="712" y="208">vLLM pod-b</text>
-        <text class="sc" x="920" y="208" text-anchor="end">分數 0.86</text>
-        <text class="t3" x="712" y="234">prefix 命中</text>
-        <rect class="b0" x="800" y="225" width="118" height="9" rx="4"/><rect id="fp-b" class="b1" x="800" y="225" width="118" height="9" rx="4"/>
-        <text class="t3" x="712" y="256">在途負載</text>
-        <rect class="b0" x="800" y="247" width="118" height="9" rx="4"/><rect id="fq-b" class="b1" x="800" y="247" width="118" height="9" rx="4"/>
-        <rect id="fb-pc" class="bx" x="696" y="282" width="238" height="84" rx="10"/>
-        <text class="t1" x="712" y="308">vLLM pod-c</text>
-        <text class="sc" x="920" y="308" text-anchor="end">分數 0.18</text>
-        <text class="t3" x="712" y="334">prefix 命中</text>
-        <rect class="b0" x="800" y="325" width="118" height="9" rx="4"/><rect id="fp-c" class="b1" x="800" y="325" width="118" height="9" rx="4"/>
-        <text class="t3" x="712" y="356">在途負載</text>
-        <rect class="b0" x="800" y="347" width="118" height="9" rx="4"/><rect id="fq-c" class="b1" x="800" y="347" width="118" height="9" rx="4"/>
-        <g id="f-tok" class="tk"><circle class="h" r="15"/><circle class="c" r="7"/></g>
+        <defs><marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f7aa8"/></marker></defs>
+        <path id="flow-line-1" class="connector" d="M130 200H200"/>
+        <path id="flow-line-2" class="connector dashed" d="M275 150C275 90 330 75 400 75"/>
+        <path id="flow-line-4" class="connector" d="M350 200C480 200 560 224 696 224"/>
+        <path class="connector dashed" d="M680 56H624" marker-end="url(#arrowhead)"/>
+        <text class="edge-label" x="266" y="100" text-anchor="end">ext-proc gRPC</text>
+        <text class="edge-label" x="520" y="194" text-anchor="middle">轉發到 pod :8000</text>
+        <rect id="flow-box-client" class="box" x="20" y="170" width="110" height="60" rx="10"/>
+        <text class="text-primary" x="75" y="206" text-anchor="middle">Client</text>
+        <rect id="flow-box-gateway" class="box" x="200" y="150" width="150" height="100" rx="12"/>
+        <text class="text-primary" x="275" y="186" text-anchor="middle">Gateway</text>
+        <text class="text-secondary" x="275" y="208" text-anchor="middle">HTTPRoute 比對</text>
+        <text class="text-tertiary" x="275" y="230" text-anchor="middle">qwen3-kserve-route</text>
+        <rect id="flow-box-endpoint-picker" class="box" x="400" y="20" width="222" height="110" rx="12"/>
+        <text class="text-primary" x="511" y="50" text-anchor="middle">EPP（排程器）</text>
+        <text class="text-tertiary" x="511" y="72" text-anchor="middle">qwen3-epp-service:9002</text>
+        <text id="flow-status" class="text-secondary" x="511" y="106" text-anchor="middle">等待請求</text>
+        <rect class="frame" x="680" y="26" width="270" height="352" rx="14"/>
+        <text class="text-primary" x="696" y="52">InferencePool</text>
+        <text class="text-tertiary" x="696" y="71">endpointPickerRef → EPP</text>
+        <rect id="flow-box-pod-a" class="box" x="696" y="82" width="238" height="84" rx="10"/>
+        <text class="text-primary" x="712" y="108">vLLM pod-a</text>
+        <text class="score" x="920" y="108" text-anchor="end">分數 0.42</text>
+        <text class="text-tertiary" x="712" y="134">prefix 命中</text>
+        <rect class="bar-track" x="800" y="125" width="118" height="9" rx="4"/><rect id="flow-prefix-bar-pod-a" class="bar-fill" x="800" y="125" width="118" height="9" rx="4"/>
+        <text class="text-tertiary" x="712" y="156">在途負載</text>
+        <rect class="bar-track" x="800" y="147" width="118" height="9" rx="4"/><rect id="flow-load-bar-pod-a" class="bar-fill" x="800" y="147" width="118" height="9" rx="4"/>
+        <rect id="flow-box-pod-b" class="box" x="696" y="182" width="238" height="84" rx="10"/>
+        <text class="text-primary" x="712" y="208">vLLM pod-b</text>
+        <text class="score" x="920" y="208" text-anchor="end">分數 0.86</text>
+        <text class="text-tertiary" x="712" y="234">prefix 命中</text>
+        <rect class="bar-track" x="800" y="225" width="118" height="9" rx="4"/><rect id="flow-prefix-bar-pod-b" class="bar-fill" x="800" y="225" width="118" height="9" rx="4"/>
+        <text class="text-tertiary" x="712" y="256">在途負載</text>
+        <rect class="bar-track" x="800" y="247" width="118" height="9" rx="4"/><rect id="flow-load-bar-pod-b" class="bar-fill" x="800" y="247" width="118" height="9" rx="4"/>
+        <rect id="flow-box-pod-c" class="box" x="696" y="282" width="238" height="84" rx="10"/>
+        <text class="text-primary" x="712" y="308">vLLM pod-c</text>
+        <text class="score" x="920" y="308" text-anchor="end">分數 0.18</text>
+        <text class="text-tertiary" x="712" y="334">prefix 命中</text>
+        <rect class="bar-track" x="800" y="325" width="118" height="9" rx="4"/><rect id="flow-prefix-bar-pod-c" class="bar-fill" x="800" y="325" width="118" height="9" rx="4"/>
+        <text class="text-tertiary" x="712" y="356">在途負載</text>
+        <rect class="bar-track" x="800" y="347" width="118" height="9" rx="4"/><rect id="flow-load-bar-pod-c" class="bar-fill" x="800" y="347" width="118" height="9" rx="4"/>
+        <g id="flow-token" class="token"><circle class="halo" r="15"/><circle class="core" r="7"/></g>
       </svg>
       </div>
-      <figcaption class="cap">EPP 不是代理：它只回答「送哪個 pod」，真正的流量由 Gateway 直接送到 vLLM。</figcaption>
+      <figcaption class="caption">EPP 不是代理：它只回答「送哪個 pod」，真正的流量由 Gateway 直接送到 vLLM。</figcaption>
     </figure>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>Client 送出請求</b><code>POST /demo/qwen3/v1/chat/completions</code>；或打 <code>/v1/chat/completions</code> 並帶 header <code>X-Gateway-Model-Name: qwen3</code>。</li>
         <li><b>Gateway 比對 HTTPRoute</b>qwen3-kserve-route 的規則把路徑改寫成 <code>/v1/...</code>，backend 指向 InferencePool，而不是一般的 Service。</li>
@@ -280,11 +280,11 @@ footer{color:var(--dim);font-size:14px}
 </div>
 </header>
 
-<nav class="toc" aria-label="章節"><div class="scroll">
-  <a href="#arch">專案全貌</a><a href="#objs">子資源</a><a href="#loop">Reconcile</a><a href="#merge">Preset 合併</a><a href="#topo">拓撲切換</a><a href="#vllm">vLLM</a><a href="#epp">EPP</a><a href="#pd">P/D 分離</a><a href="#status">狀態</a><a href="#watch">觸發來源</a><a href="#stop">停止與刪除</a><a href="#feat">各項功能</a><a href="#gaps">不一致</a><a href="#read">閱讀順序</a>
+<nav class="table-of-contents" aria-label="章節"><div class="scroll">
+  <a href="#architecture">專案全貌</a><a href="#objects">子資源</a><a href="#loop">Reconcile</a><a href="#merge">Preset 合併</a><a href="#topology">拓撲切換</a><a href="#vllm">vLLM</a><a href="#endpoint-picker">EPP</a><a href="#prefill-decode">P/D 分離</a><a href="#status">狀態</a><a href="#watch">觸發來源</a><a href="#stop">停止與刪除</a><a href="#features">各項功能</a><a href="#gaps">不一致</a><a href="#read">閱讀順序</a>
 </div></nav>
 
-<section class="band" id="arch"><div class="wrap">
+<section class="band" id="architecture"><div class="wrap">
   <h2>這個 repo 有兩套系統，vLLM 與 EPP 屬於 LLMInferenceService 這一套</h2>
   <p>兩套系統共用 <code>kserve</code> namespace 裡的 <code>inferenceservice-config</code> ConfigMap，但 CRD、控制器與路由方式都分開。傳統的 InferenceService 也能跑 vLLM（<code>python/huggingfaceserver</code> 在程式內嵌 vLLM），只是沒有 EPP 的智慧路由。</p>
   <div class="scroll"><table class="stack">
@@ -322,7 +322,7 @@ footer{color:var(--dim);font-size:14px}
   </ul>
 </div></section>
 
-<section class="band" id="objs"><div class="wrap">
+<section class="band" id="objects"><div class="wrap">
   <h2>一個服務會展開成十幾個子資源，名稱都由服務名稱推導</h2>
   <p>名稱以 <code>kmeta.ChildName</code> 組成，太長時截斷並加上 hash。除了共用的 PVC evictor 與叢集層級的 ClusterRoleBinding，其他子資源都帶 ownerReference 指回服務，刪除服務時由 Kubernetes GC 回收。</p>
   <div class="scroll"><table class="stack">
@@ -353,10 +353,10 @@ footer{color:var(--dim);font-size:14px}
   <h2>每一輪 reconcile 都走同一條固定流水線</h2>
   <p>入口是 <code>controller.go</code> 的 <code>Reconcile</code>。合併後的 spec 只存在記憶體裡，控制器只會寫 status，從不改寫使用者的 spec。左邊是一般情況，右邊是服務正在刪除時走的路。</p>
   <div class="two">
-    <div id="f-rc">
+    <div id="figure-reconcile">
       <h4>一般 reconcile</h4>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>讀取服務</b>找不到就結束，NotFound 視為成功。</li>
         <li><b>確保 finalizer</b>沒有 <code>serving.kserve.io/llmisvc-finalizer</code> 就加上並 Update。</li>
@@ -371,10 +371,10 @@ footer{color:var(--dim);font-size:14px}
         <li><b>寫入 status</b>和最新版本做 DeepEqual，有變才寫；Ready 翻轉時發出 Event。</li>
       </ol></div>
     </div>
-    <div id="f-rd">
+    <div id="figure-reconcile-deletion">
       <h4>刪除中（有 deletionTimestamp）</h4>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>偵測到 deletionTimestamp</b>使用者刪除了服務，但物件因為 finalizer 還留著。</li>
         <li><b>等 group 成員放手</b>還有同組成員的 HTTPRoute 引用它時，GroupReady=False（FinalizationPending），5 秒後再檢查。</li>
@@ -396,13 +396,13 @@ footer{color:var(--dim);font-size:14px}
 <section class="band" id="merge"><div class="wrap">
   <h2>Pod 規格來自四層設定的合併，而不是寫死在控制器裡</h2>
   <p>控制器做的事是：挑 preset、合併、套用 Go template、產生 Kubernetes 物件。下面的例子是一個單節點加 scheduler 的服務，指定了 <code>spec.runtime: my-vllm</code> 與 <code>baseRefs: [team-gpu-defaults]</code>。越右邊的層優先權越高，最右欄是合併結果，圓點標出值來自哪一層。</p>
-  <div class="fx" id="f-mg">
+  <div class="figure-grid" id="figure-merge">
     <div>
-      <div class="scroll"><table id="mg">
-        <thead><tr><th>欄位</th><th><span class="src s0">①</span>ServingRuntime</th><th><span class="src s1">②</span>自動 preset</th><th><span class="src s2">③</span>baseRefs</th><th><span class="src s3">④</span>服務 spec</th><th>合併結果</th></tr></thead>
+      <div class="scroll"><table id="merge-table">
+        <thead><tr><th>欄位</th><th><span class="source source-0">①</span>ServingRuntime</th><th><span class="source source-1">②</span>自動 preset</th><th><span class="source source-2">③</span>baseRefs</th><th><span class="source source-3">④</span>服務 spec</th><th>合併結果</th></tr></thead>
         <tbody></tbody>
       </table></div>
-      <pre class="y" id="mgst">status:
+      <pre class="yaml" id="merge-status">status:
   annotations:                       # 第一次 reconcile 釘選的 preset 名稱
     serving.kserve.io/config-llm-template: kserve-config-llm-template
     serving.kserve.io/config-llm-scheduler: kserve-config-llm-scheduler
@@ -415,8 +415,8 @@ footer{color:var(--dim);font-size:14px}
   - {name: team-gpu-defaults, namespace: demo, source: UserRef}</pre>
     </div>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>① ServingRuntime</b><code>spec.runtime</code> 解析成 ServingRuntime 的容器，當作優先權最低的底層。</li>
         <li><b>② 自動選出的 preset</b>依拓撲選中 kserve-config-llm-template 與 kserve-config-llm-scheduler。preset 自帶 image，蓋掉了 ①。</li>
@@ -451,39 +451,39 @@ footer{color:var(--dim);font-size:14px}
   </ul>
 </div></section>
 
-<section class="band" id="topo"><div class="wrap">
+<section class="band" id="topology"><div class="wrap">
   <h2>控制器不記錄拓撲狀態：每一輪都把所有可能的子資源重算一次</h2>
   <p>選一種拓撲，看控制器在同一輪 reconcile 裡建立與刪除了什麼。每種子資源都有自己的判斷：該存在就建立或更新，不該存在就刪除。所以把 <code>worker</code> 從 spec 拿掉時，同一輪會刪掉 LWS、建立 Deployment，不需要任何遷移程式。</p>
-  <div id="f-topo">
-    <div class="seg" role="group" aria-label="選擇拓撲">
-      <button type="button" data-t="single" aria-pressed="false">單節點</button>
-      <button type="button" data-t="multi" aria-pressed="false">多節點（LWS）</button>
-      <button type="button" data-t="pd" aria-pressed="false">P/D 分離</button>
-      <button type="button" data-t="pdds" aria-pressed="false">P/D 用 DisaggregatedSet</button>
-      <button type="button" data-t="ref" aria-pressed="false">外部 InferencePool</button>
-      <button type="button" data-t="stop" aria-pressed="false">stop</button>
+  <div id="figure-topology">
+    <div class="segmented-control" role="group" aria-label="選擇拓撲">
+      <button type="button" data-topology="singleNode" aria-pressed="false">單節點</button>
+      <button type="button" data-topology="multiNode" aria-pressed="false">多節點（LWS）</button>
+      <button type="button" data-topology="prefillDecode" aria-pressed="false">P/D 分離</button>
+      <button type="button" data-topology="prefillDecodeDisaggregatedSet" aria-pressed="false">P/D 用 DisaggregatedSet</button>
+      <button type="button" data-topology="externalPool" aria-pressed="false">外部 InferencePool</button>
+      <button type="button" data-topology="stop" aria-pressed="false">stop</button>
     </div>
-    <div class="tg">
+    <div class="topology-grid">
       <div><h4>Workload（vLLM）</h4><div class="chips">
-        <div class="chip" data-k="tls"><span class="k">Secret</span><span class="n">qwen3-kserve-self-signed-certs</span></div>
-        <div class="chip" data-k="ds"><span class="k">DisaggregatedSet</span><span class="n">qwen3-kserve-pd</span></div>
-        <div class="chip" data-k="sa2"><span class="k">ServiceAccount（多節點）</span><span class="n">qwen3-kserve-mn</span></div>
-        <div class="chip" data-k="lws"><span class="k">LeaderWorkerSet</span><span class="n">qwen3-kserve-mn</span></div>
-        <div class="chip" data-k="sa1"><span class="k">ServiceAccount、Role、RoleBinding（routing sidecar 用）</span><span class="n">qwen3-kserve</span></div>
-        <div class="chip" data-k="dep"><span class="k">Deployment</span><span class="n">qwen3-kserve</span></div>
-        <div class="chip" data-k="depP"><span class="k">Deployment（prefill）</span><span class="n">qwen3-kserve-prefill</span></div>
-        <div class="chip" data-k="svc"><span class="k">Service</span><span class="n">qwen3-kserve-workload-svc</span></div>
+        <div class="chip" data-resource="tls"><span class="kind">Secret</span><span class="name">qwen3-kserve-self-signed-certs</span></div>
+        <div class="chip" data-resource="disaggregatedSet"><span class="kind">DisaggregatedSet</span><span class="name">qwen3-kserve-pd</span></div>
+        <div class="chip" data-resource="multiNodeServiceAccount"><span class="kind">ServiceAccount（多節點）</span><span class="name">qwen3-kserve-mn</span></div>
+        <div class="chip" data-resource="leaderWorkerSet"><span class="kind">LeaderWorkerSet</span><span class="name">qwen3-kserve-mn</span></div>
+        <div class="chip" data-resource="routingServiceAccount"><span class="kind">ServiceAccount、Role、RoleBinding（routing sidecar 用）</span><span class="name">qwen3-kserve</span></div>
+        <div class="chip" data-resource="deployment"><span class="kind">Deployment</span><span class="name">qwen3-kserve</span></div>
+        <div class="chip" data-resource="prefillDeployment"><span class="kind">Deployment（prefill）</span><span class="name">qwen3-kserve-prefill</span></div>
+        <div class="chip" data-resource="service"><span class="kind">Service</span><span class="name">qwen3-kserve-workload-svc</span></div>
       </div></div>
       <div><h4>Router（EPP 與路由）</h4><div class="chips">
-        <div class="chip" data-k="esa"><span class="k">ServiceAccount、Role、RoleBinding、ClusterRoleBinding</span><span class="n">qwen3-epp-sa</span></div>
-        <div class="chip" data-k="epp"><span class="k">Deployment（EPP）</span><span class="n">qwen3-kserve-router-scheduler</span></div>
-        <div class="chip" data-k="esvc"><span class="k">Service（EPP）</span><span class="n">qwen3-epp-service</span></div>
-        <div class="chip" data-k="pool"><span class="k">InferencePool</span><span class="n">qwen3-inference-pool</span></div>
-        <div class="chip" data-k="route"><span class="k">HTTPRoute</span><span class="n">qwen3-kserve-route</span></div>
+        <div class="chip" data-resource="endpointPickerServiceAccount"><span class="kind">ServiceAccount、Role、RoleBinding、ClusterRoleBinding</span><span class="name">qwen3-epp-sa</span></div>
+        <div class="chip" data-resource="endpointPickerDeployment"><span class="kind">Deployment（EPP）</span><span class="name">qwen3-kserve-router-scheduler</span></div>
+        <div class="chip" data-resource="endpointPickerService"><span class="kind">Service（EPP）</span><span class="name">qwen3-epp-service</span></div>
+        <div class="chip" data-resource="pool"><span class="kind">InferencePool</span><span class="name">qwen3-inference-pool</span></div>
+        <div class="chip" data-resource="route"><span class="kind">HTTPRoute</span><span class="name">qwen3-kserve-route</span></div>
       </div></div>
-      <div class="log"><h4 id="tloghead">控制器發出的 Event</h4><ol id="tlog"></ol></div>
+      <div class="log"><h4 id="topology-log-heading">控制器發出的 Event</h4><ol id="topology-log"></ol></div>
     </div>
-    <p class="note" id="tnote"></p>
+    <p class="note" id="topology-note"></p>
   </div>
   <h3>背後的通用 helper（lifecycle_crud.go）</h3>
   <ul>
@@ -498,23 +498,23 @@ footer{color:var(--dim);font-size:14px}
 <section class="band" id="vllm"><div class="wrap">
   <h2>vLLM pod 從建立到接到流量，要經過七個階段</h2>
   <p>控制器負責產生 Deployment 並觀察它的狀態；下載模型、啟動 vLLM、探針檢查都在 pod 裡發生，啟動邏輯寫在 preset 的 bash 腳本裡。</p>
-  <div class="fx" id="f-pod">
+  <div class="figure-grid" id="figure-pod">
     <div class="pod">
-      <div class="ph"><span class="mono">Pod qwen3-kserve-7c9f6d-x2lkq</span><span class="pill" id="ps-ph">Pending</span></div>
-      <div class="ph"><span>節點</span><span id="ps-node" class="mono">尚未排程</span></div>
-      <div class="ctr"><div class="row"><span>init：storage-initializer</span><span id="ps-it">等待</span></div><div class="bar"><i id="ps-ib"></i></div></div>
-      <div class="ctr"><div class="row"><span>main：vLLM</span><span id="ps-mt">等待</span></div><div class="bar"><i id="ps-mb"></i></div><pre class="lg" id="ps-lg"></pre></div>
-      <div class="conds">
-        <span class="cd" id="pc-0">Deployment Available<small></small></span>
-        <span class="cd" id="pc-1">MainWorkloadReady<small></small></span>
-        <span class="cd" id="pc-2">WorkloadsReady<small></small></span>
-        <span class="cd" id="pc-3">Ready<small></small></span>
-        <span class="cd" id="pc-4">EPP 開始分流<small></small></span>
+      <div class="pod-row"><span class="monospace">Pod qwen3-kserve-7c9f6d-x2lkq</span><span class="pill" id="pod-phase">Pending</span></div>
+      <div class="pod-row"><span>節點</span><span id="pod-node" class="monospace">尚未排程</span></div>
+      <div class="container"><div class="row"><span>init：storage-initializer</span><span id="pod-init-text">等待</span></div><div class="bar"><i id="pod-init-bar"></i></div></div>
+      <div class="container"><div class="row"><span>main：vLLM</span><span id="pod-main-text">等待</span></div><div class="bar"><i id="pod-main-bar"></i></div><pre class="log-output" id="pod-log"></pre></div>
+      <div class="conditions">
+        <span class="condition" id="pod-condition-0">Deployment Available<small></small></span>
+        <span class="condition" id="pod-condition-1">MainWorkloadReady<small></small></span>
+        <span class="condition" id="pod-condition-2">WorkloadsReady<small></small></span>
+        <span class="condition" id="pod-condition-3">Ready<small></small></span>
+        <span class="condition" id="pod-condition-4">EPP 開始分流<small></small></span>
       </div>
     </div>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>控制器建立 Deployment</b>pod 模板是合併後的 spec，再加上 storage-initializer、TLS volume 與 <code>llm-d.ai/role</code> label。</li>
         <li><b>排程到 GPU 節點</b>kube-scheduler 依 <code>nvidia.com/gpu</code> 等 requests 挑節點，pod 仍是 Pending。</li>
@@ -541,45 +541,45 @@ footer{color:var(--dim);font-size:14px}
   <p>EPP 的 filter 靠這個 label 分辨 decode、prefill；沒有 P/D 時，值依 llm-d-router 版本是 <code>both</code> 或 <code>prefill-decode</code>。這個 label 也是 Deployment selector 的一部分，而 selector 建立後不能改，所以已經存在的 workload 會保留原本的值，避免升級 KServe 時讓所有 Deployment 壞掉。</p>
 </div></section>
 
-<section class="band" id="epp"><div class="wrap">
+<section class="band" id="endpoint-picker"><div class="wrap">
   <h2>EPP 只有在 spec 帶 scheduler template、且沒有指向外部 InferencePool 時，才由 KServe 管理</h2>
   <p>條件不成立時，下面所有物件都走刪除分支。建立順序如下，每一步完成後物件才會出現在左邊。</p>
-  <div class="fx" id="f-epp">
+  <div class="figure-grid" id="figure-endpoint-picker">
     <div class="shelf">
-      <div class="er" data-s="0"><span class="rl">身分與權限</span>
-        <div class="ob"><span class="k">ServiceAccount</span><span class="n">qwen3-epp-sa</span></div>
-        <div class="ob"><span class="k">Role、RoleBinding</span><span class="n">qwen3-epp-role、qwen3-epp-rb</span></div>
-        <div class="ob"><span class="k">ClusterRoleBinding → system:auth-delegator</span><span class="n">demo-qwen3-epp-auth-rb</span></div>
+      <div class="shelf-row" data-step="0"><span class="row-label">身分與權限</span>
+        <div class="object"><span class="kind">ServiceAccount</span><span class="name">qwen3-epp-sa</span></div>
+        <div class="object"><span class="kind">Role、RoleBinding</span><span class="name">qwen3-epp-role、qwen3-epp-rb</span></div>
+        <div class="object"><span class="kind">ClusterRoleBinding → system:auth-delegator</span><span class="name">demo-qwen3-epp-auth-rb</span></div>
       </div>
-      <div class="er" data-s="1"><span class="rl">Tokenizer（選配）</span>
-        <div class="ob opt"><span class="k">Deployment 與 Service</span><span class="n">qwen3-tokenizer :8000</span></div>
+      <div class="shelf-row" data-step="1"><span class="row-label">Tokenizer（選配）</span>
+        <div class="object optional"><span class="kind">Deployment 與 Service</span><span class="name">qwen3-tokenizer :8000</span></div>
       </div>
-      <div class="er" data-s="2"><span class="rl">EPP Deployment</span>
-        <div class="ob"><span class="k">Deployment · strategy: Recreate</span><span class="n">qwen3-kserve-router-scheduler</span>
-          <ol class="pri">
+      <div class="shelf-row" data-step="2"><span class="row-label">EPP Deployment</span>
+        <div class="object"><span class="kind">Deployment · strategy: Recreate</span><span class="name">qwen3-kserve-router-scheduler</span>
+          <ol class="priority-list">
             <li>1. spec 的 scheduler.config（preset 注入的 eppconfig-default 也在這裡）</li>
             <li>2. 模板 args 裡的 --config-text 或 --config-file</li>
             <li>3. 現有 Deployment 上的設定</li>
             <li>4. 依版本產生的內建預設（舊版 router）</li>
           </ol>
-          <div class="pods"><span class="pd" id="ep-old">EPP pod</span><span class="pd hide" id="ep-new">新 pod</span></div>
+          <div class="pods"><span class="pod-chip" id="endpoint-picker-old-pod">EPP pod</span><span class="pod-chip hide" id="endpoint-picker-new-pod">新 pod</span></div>
         </div>
       </div>
-      <div class="er" data-s="3"><span class="rl">EPP Service</span>
-        <div class="ob"><span class="k">Service</span><span class="n">qwen3-epp-service</span></div>
-        <div class="ob"><span class="k">ports</span><span class="n">grpc 9002 · grpc-health 9003 · metrics 9090 · zmq 5557</span></div>
+      <div class="shelf-row" data-step="3"><span class="row-label">EPP Service</span>
+        <div class="object"><span class="kind">Service</span><span class="name">qwen3-epp-service</span></div>
+        <div class="object"><span class="kind">ports</span><span class="name">grpc 9002 · grpc-health 9003 · metrics 9090 · zmq 5557</span></div>
       </div>
-      <div class="er" data-s="4"><span class="rl">InferencePool</span>
-        <div class="ob"><span class="k">inference.networking.k8s.io/v1</span><span class="n">qwen3-inference-pool</span></div>
-        <div class="ob opt"><span class="k">x-k8s.io/v1alpha2（CRD 存在時）</span><span class="n">qwen3-inference-pool</span></div>
+      <div class="shelf-row" data-step="4"><span class="row-label">InferencePool</span>
+        <div class="object"><span class="kind">inference.networking.k8s.io/v1</span><span class="name">qwen3-inference-pool</span></div>
+        <div class="object optional"><span class="kind">x-k8s.io/v1alpha2（CRD 存在時）</span><span class="name">qwen3-inference-pool</span></div>
       </div>
-      <div class="er" data-s="5"><span class="rl">更新觸發</span>
-        <div class="ob"><span class="k">pod template 改變</span><span class="n">例如升級 llm-d-router image</span></div>
+      <div class="shelf-row" data-step="5"><span class="row-label">更新觸發</span>
+        <div class="object"><span class="kind">pod template 改變</span><span class="name">例如升級 llm-d-router image</span></div>
       </div>
     </div>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>身分與權限</b>EPP 需要 watch pods 與 InferencePool；綁到 system:auth-delegator 是為了驗證 <code>/metrics</code> 請求的 token。</li>
         <li><b>Tokenizer（選配）</b>EPP 設定用到 token-producer，或設定 <code>scheduler.tokenizer</code> 時才建立。刻意排在 EPP 之前，讓 EPP 第一次連線時 DNS 已可解析。</li>
@@ -594,52 +594,52 @@ footer{color:var(--dim);font-size:14px}
   <p>大部分是相容性轉換。<code>schedulerTransform</code> 依 scheduler 上的 <code>app.kubernetes.io/version</code> annotation 判斷 llm-d-router 版本，把舊的 plugin 名稱與參數改寫成新格式，例如把單一的 <code>precise-prefix-cache-scorer</code> 拆成 token-producer、precise-prefix-cache-producer、prefix-cache-scorer 三個 plugin。設定來源的第 3 項（沿用現有 Deployment）也是為了升級時不改變排程行為。</p>
 </div></section>
 
-<section class="band" id="pd"><div class="wrap">
+<section class="band" id="prefill-decode"><div class="wrap">
   <h2>P/D 分離讓 prefill 與 decode 各自擴縮，KV cache 經 NIXL 在兩者之間搬移</h2>
   <p>設定 <code>spec.prefill</code> 後，decode 與 prefill 成為兩組獨立的 workload。decode pod 裡多了一個 <code>llm-d-routing-sidecar</code>（native sidecar，佔用 :8000），vLLM 改聽 :8001。</p>
-  <div class="fx" id="f-pd">
+  <div class="figure-grid" id="figure-prefill-decode">
     <figure style="margin:0">
-      <div class="sv">
+      <div class="svg-frame">
       <svg viewBox="0 0 960 380" role="img" aria-label="EPP 選出 prefill 與 decode pod；Gateway 把請求送到 decode pod 的 sidecar，sidecar 先請 prefill pod 計算 prompt，decode 端的 vLLM 再經 NIXL 讀取 KV cache 並生成回應">
-        <path id="pl-1" class="ln ds" d="M85 160C85 90 150 75 210 75"/>
-        <path id="pl-2" class="ln" d="M150 205C300 205 420 297 536 297"/>
-        <path id="pl-3" class="ln" d="M616 264C616 200 615 150 615 116"/>
-        <path id="pl-4" class="ln ds" d="M690 116C700 190 820 200 824 264"/>
-        <path id="pl-5" class="ln" d="M696 297H744"/>
-        <text class="lb" x="128" y="104" text-anchor="end">ext-proc</text>
-        <text class="lb" x="784" y="150">NIXL：KV blocks</text>
-        <rect id="pb-gw" class="bx" x="20" y="160" width="130" height="70" rx="12"/>
-        <text class="t1" x="85" y="201" text-anchor="middle">Gateway</text>
-        <rect id="pb-epp" class="bx" x="210" y="20" width="236" height="110" rx="12"/>
-        <text class="t1" x="328" y="48" text-anchor="middle">EPP</text>
-        <text class="t2" x="328" y="76" text-anchor="middle">prefill profile → prefill-a</text>
-        <text class="t2" x="328" y="100" text-anchor="middle">decode profile → decode-0</text>
-        <rect id="pb-pf" class="fr" x="500" y="20" width="440" height="110" rx="14"/>
-        <text class="t3" x="926" y="40" text-anchor="end">prefill workload：qwen3-kserve-prefill</text>
-        <rect id="pb-pa" class="bx" x="520" y="48" width="190" height="66" rx="10"/>
-        <text class="t1" x="615" y="76" text-anchor="middle">prefill-a</text>
-        <text class="t3" x="615" y="98" text-anchor="middle">vLLM · kv_producer</text>
-        <rect class="bx" x="730" y="48" width="190" height="66" rx="10"/>
-        <text class="t1" x="825" y="76" text-anchor="middle">prefill-b</text>
-        <text class="t3" x="825" y="98" text-anchor="middle">vLLM · kv_producer</text>
-        <rect id="pb-df" class="fr" x="500" y="200" width="440" height="164" rx="14"/>
-        <text class="t3" x="926" y="220" text-anchor="end">decode workload：qwen3-kserve</text>
-        <text class="t3" x="520" y="252">decode-0 pod</text>
-        <rect id="pb-sc" class="bx" x="536" y="264" width="160" height="66" rx="10"/>
-        <text class="t1" x="616" y="292" text-anchor="middle">routing sidecar</text>
-        <text class="t3" x="616" y="314" text-anchor="middle">:8000</text>
-        <rect id="pb-vl" class="bx" x="744" y="264" width="170" height="66" rx="10"/>
-        <text class="t1" x="829" y="292" text-anchor="middle">vLLM · kv_consumer</text>
-        <text class="t3" x="829" y="314" text-anchor="middle">:8001</text>
-        <g id="pd-kv" class="tk kv"><rect x="-15" y="-6" width="8" height="12" rx="2"/><rect x="-4" y="-6" width="8" height="12" rx="2"/><rect x="7" y="-6" width="8" height="12" rx="2"/></g>
-        <g id="pd-tok" class="tk"><circle class="h" r="15"/><circle class="c" r="7"/></g>
+        <path id="prefill-decode-line-1" class="connector dashed" d="M85 160C85 90 150 75 210 75"/>
+        <path id="prefill-decode-line-2" class="connector" d="M150 205C300 205 420 297 536 297"/>
+        <path id="prefill-decode-line-3" class="connector" d="M616 264C616 200 615 150 615 116"/>
+        <path id="prefill-decode-line-4" class="connector dashed" d="M690 116C700 190 820 200 824 264"/>
+        <path id="prefill-decode-line-5" class="connector" d="M696 297H744"/>
+        <text class="edge-label" x="128" y="104" text-anchor="end">ext-proc</text>
+        <text class="edge-label" x="784" y="150">NIXL：KV blocks</text>
+        <rect id="prefill-decode-box-gateway" class="box" x="20" y="160" width="130" height="70" rx="12"/>
+        <text class="text-primary" x="85" y="201" text-anchor="middle">Gateway</text>
+        <rect id="prefill-decode-box-endpoint-picker" class="box" x="210" y="20" width="236" height="110" rx="12"/>
+        <text class="text-primary" x="328" y="48" text-anchor="middle">EPP</text>
+        <text class="text-secondary" x="328" y="76" text-anchor="middle">prefill profile → prefill-a</text>
+        <text class="text-secondary" x="328" y="100" text-anchor="middle">decode profile → decode-0</text>
+        <rect id="prefill-decode-frame-prefill" class="frame" x="500" y="20" width="440" height="110" rx="14"/>
+        <text class="text-tertiary" x="926" y="40" text-anchor="end">prefill workload：qwen3-kserve-prefill</text>
+        <rect id="prefill-decode-box-prefill-a" class="box" x="520" y="48" width="190" height="66" rx="10"/>
+        <text class="text-primary" x="615" y="76" text-anchor="middle">prefill-a</text>
+        <text class="text-tertiary" x="615" y="98" text-anchor="middle">vLLM · kv_producer</text>
+        <rect class="box" x="730" y="48" width="190" height="66" rx="10"/>
+        <text class="text-primary" x="825" y="76" text-anchor="middle">prefill-b</text>
+        <text class="text-tertiary" x="825" y="98" text-anchor="middle">vLLM · kv_producer</text>
+        <rect id="prefill-decode-frame-decode" class="frame" x="500" y="200" width="440" height="164" rx="14"/>
+        <text class="text-tertiary" x="926" y="220" text-anchor="end">decode workload：qwen3-kserve</text>
+        <text class="text-tertiary" x="520" y="252">decode-0 pod</text>
+        <rect id="prefill-decode-box-sidecar" class="box" x="536" y="264" width="160" height="66" rx="10"/>
+        <text class="text-primary" x="616" y="292" text-anchor="middle">routing sidecar</text>
+        <text class="text-tertiary" x="616" y="314" text-anchor="middle">:8000</text>
+        <rect id="prefill-decode-box-vllm" class="box" x="744" y="264" width="170" height="66" rx="10"/>
+        <text class="text-primary" x="829" y="292" text-anchor="middle">vLLM · kv_consumer</text>
+        <text class="text-tertiary" x="829" y="314" text-anchor="middle">:8001</text>
+        <g id="prefill-decode-key-value-blocks" class="token key-value-blocks"><rect x="-15" y="-6" width="8" height="12" rx="2"/><rect x="-4" y="-6" width="8" height="12" rx="2"/><rect x="7" y="-6" width="8" height="12" rx="2"/></g>
+        <g id="prefill-decode-token" class="token"><circle class="halo" r="15"/><circle class="core" r="7"/></g>
       </svg>
       </div>
-      <figcaption class="cap">實線是請求，虛線是 EPP 查詢與 KV cache 的搬移。</figcaption>
+      <figcaption class="caption">實線是請求，虛線是 EPP 查詢與 KV cache 的搬移。</figcaption>
     </figure>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>EPP 跑兩個 profile</b>disagg-profile-handler 讓 prefill-filter 挑出 prefill-a、decode-filter 挑出 decode-0。</li>
         <li><b>轉發到 decode pod 的 sidecar</b>Gateway 把請求送到 decode-0 的 :8000，選中的 prefill pod 也一併告知 sidecar。</li>
@@ -663,33 +663,33 @@ footer{color:var(--dim);font-size:14px}
 <section class="band" id="status"><div class="wrap">
   <h2>Ready 由三個上層 condition 彙總，並帶出失敗的原因</h2>
   <p>選一個情境，或直接點任一葉節點，在 True、False、未設定之間切換。子 condition 只有在對應功能啟用時才會出現，沒啟用就清除，不會擋住 Ready。</p>
-  <div id="f-cond">
-    <div class="seg" role="group" aria-label="選擇情境">
-      <button type="button" data-sc="ok" aria-pressed="false">全部正常</button>
-      <button type="button" data-sc="dl" aria-pressed="false">模型還在下載</button>
-      <button type="button" data-sc="epp" aria-pressed="false">EPP 起不來</button>
-      <button type="button" data-sc="cfg" aria-pressed="false">找不到 baseRef 設定</button>
-      <button type="button" data-sc="gw" aria-pressed="false">Gateway 未就緒</button>
-      <button type="button" data-sc="stop" aria-pressed="false">服務被 stop</button>
+  <div id="figure-conditions">
+    <div class="segmented-control" role="group" aria-label="選擇情境">
+      <button type="button" data-scenario="healthy" aria-pressed="false">全部正常</button>
+      <button type="button" data-scenario="downloading" aria-pressed="false">模型還在下載</button>
+      <button type="button" data-scenario="endpointPickerFailing" aria-pressed="false">EPP 起不來</button>
+      <button type="button" data-scenario="configurationMissing" aria-pressed="false">找不到 baseRef 設定</button>
+      <button type="button" data-scenario="gatewayNotReady" aria-pressed="false">Gateway 未就緒</button>
+      <button type="button" data-scenario="stop" aria-pressed="false">服務被 stop</button>
     </div>
     <div class="tree">
-      <div class="nd root" data-c="Ready">Ready <span class="s"></span><span class="r"></span></div>
+      <div class="tree-node root" data-condition="Ready">Ready <span class="status"></span><span class="reason"></span></div>
       <div class="kids">
-        <div><button type="button" class="nd" data-c="PresetsCombined">PresetsCombined <span class="s"></span><span class="r"></span></button></div>
-        <div><div class="nd" data-c="WorkloadsReady">WorkloadsReady <span class="s"></span><span class="r"></span></div>
-          <div class="lv">
-            <button type="button" class="nd" data-c="MainWorkloadReady">MainWorkloadReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="PrefillWorkloadReady">PrefillWorkloadReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="ScalingReady">ScalingReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="PVCEvictorReady">PVCEvictorReady <span class="s"></span><span class="r"></span></button>
+        <div><button type="button" class="tree-node" data-condition="PresetsCombined">PresetsCombined <span class="status"></span><span class="reason"></span></button></div>
+        <div><div class="tree-node" data-condition="WorkloadsReady">WorkloadsReady <span class="status"></span><span class="reason"></span></div>
+          <div class="leaves">
+            <button type="button" class="tree-node" data-condition="MainWorkloadReady">MainWorkloadReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="PrefillWorkloadReady">PrefillWorkloadReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="ScalingReady">ScalingReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="PVCEvictorReady">PVCEvictorReady <span class="status"></span><span class="reason"></span></button>
           </div></div>
-        <div><div class="nd" data-c="RouterReady">RouterReady <span class="s"></span><span class="r"></span></div>
-          <div class="lv">
-            <button type="button" class="nd" data-c="GatewaysReady">GatewaysReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="HTTPRoutesReady">HTTPRoutesReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="InferencePoolReady">InferencePoolReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="SchedulerWorkloadReady">SchedulerWorkloadReady <span class="s"></span><span class="r"></span></button>
-            <button type="button" class="nd" data-c="TokenizerReady">TokenizerReady <span class="s"></span><span class="r"></span></button>
+        <div><div class="tree-node" data-condition="RouterReady">RouterReady <span class="status"></span><span class="reason"></span></div>
+          <div class="leaves">
+            <button type="button" class="tree-node" data-condition="GatewaysReady">GatewaysReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="HTTPRoutesReady">HTTPRoutesReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="InferencePoolReady">InferencePoolReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="SchedulerWorkloadReady">SchedulerWorkloadReady <span class="status"></span><span class="reason"></span></button>
+            <button type="button" class="tree-node" data-condition="TokenizerReady">TokenizerReady <span class="status"></span><span class="reason"></span></button>
           </div></div>
       </div>
     </div>
@@ -749,7 +749,7 @@ footer{color:var(--dim);font-size:14px}
   </div>
 </div></section>
 
-<section class="band" id="feat"><div class="wrap">
+<section class="band" id="features"><div class="wrap">
   <h2>各項功能：怎麼開、控制器做了什麼</h2>
   <p>分成六類。「狀態」欄列出對應的 condition 或需要注意的地方。</p>
 
@@ -793,29 +793,29 @@ footer{color:var(--dim);font-size:14px}
 
   <h4 style="margin-top:22px">互動：routing group 的流量切分</h4>
   <p>拉動權重，或把成員 stop。被 stop 的成員整個從 backendRefs 移除；<code>/demo/qwen3-v1/...</code> 這類成員專屬路徑不參與切分。</p>
-  <div id="f-rg">
-    <div class="sv">
-    <svg id="rg-svg" viewBox="0 0 760 300" role="img" aria-label="Gateway 依權重把請求分給三個 routing group 成員">
-      <path id="rg-l0" class="ln" d="M150 150L530 60"/>
-      <path id="rg-l1" class="ln" d="M150 150L530 150"/>
-      <path id="rg-l2" class="ln" d="M150 150L530 240"/>
-      <rect class="bx hl" x="30" y="115" width="120" height="70" rx="12"/>
-      <text class="t1" x="90" y="156" text-anchor="middle">Gateway</text>
-      <rect id="rg-b0" class="bx" x="530" y="30" width="220" height="60" rx="10"/>
-      <text class="t1" x="546" y="55">qwen3-v1</text><text id="rg-s0" class="t3" x="546" y="77"></text>
-      <rect id="rg-b1" class="bx" x="530" y="120" width="220" height="60" rx="10"/>
-      <text class="t1" x="546" y="145">qwen3-v2</text><text id="rg-s1" class="t3" x="546" y="167"></text>
-      <rect id="rg-b2" class="bx" x="530" y="210" width="220" height="60" rx="10"/>
-      <text class="t1" x="546" y="235">qwen3-v3</text><text id="rg-s2" class="t3" x="546" y="257"></text>
-      <g id="rg-dots"></g>
+  <div id="figure-routing-group">
+    <div class="svg-frame">
+    <svg id="routing-group-svg" viewBox="0 0 760 300" role="img" aria-label="Gateway 依權重把請求分給三個 routing group 成員">
+      <path id="routing-group-line-0" class="connector" d="M150 150L530 60"/>
+      <path id="routing-group-line-1" class="connector" d="M150 150L530 150"/>
+      <path id="routing-group-line-2" class="connector" d="M150 150L530 240"/>
+      <rect class="box highlight" x="30" y="115" width="120" height="70" rx="12"/>
+      <text class="text-primary" x="90" y="156" text-anchor="middle">Gateway</text>
+      <rect id="routing-group-box-0" class="box" x="530" y="30" width="220" height="60" rx="10"/>
+      <text class="text-primary" x="546" y="55">qwen3-v1</text><text id="routing-group-share-0" class="text-tertiary" x="546" y="77"></text>
+      <rect id="routing-group-box-1" class="box" x="530" y="120" width="220" height="60" rx="10"/>
+      <text class="text-primary" x="546" y="145">qwen3-v2</text><text id="routing-group-share-1" class="text-tertiary" x="546" y="167"></text>
+      <rect id="routing-group-box-2" class="box" x="530" y="210" width="220" height="60" rx="10"/>
+      <text class="text-primary" x="546" y="235">qwen3-v3</text><text id="routing-group-share-2" class="text-tertiary" x="546" y="257"></text>
+      <g id="routing-group-dots"></g>
     </svg>
     </div>
-    <div class="rgc">
-      <div class="cell"><label for="rg-w0">qwen3-v1 權重</label><input id="rg-w0" type="range" min="0" max="100" value="80"><label class="ck"><input id="rg-x0" type="checkbox"> stop</label></div>
-      <div class="cell"><label for="rg-w1">qwen3-v2 權重</label><input id="rg-w1" type="range" min="0" max="100" value="20"><label class="ck"><input id="rg-x1" type="checkbox"> stop</label></div>
-      <div class="cell"><label for="rg-w2">qwen3-v3 權重</label><input id="rg-w2" type="range" min="0" max="100" value="40"><label class="ck"><input id="rg-x2" type="checkbox" checked> stop</label></div>
+    <div class="routing-group-controls">
+      <div class="cell"><label for="routing-group-weight-0">qwen3-v1 權重</label><input id="routing-group-weight-0" type="range" min="0" max="100" value="80"><label class="checkbox-label"><input id="routing-group-stop-0" type="checkbox"> stop</label></div>
+      <div class="cell"><label for="routing-group-weight-1">qwen3-v2 權重</label><input id="routing-group-weight-1" type="range" min="0" max="100" value="20"><label class="checkbox-label"><input id="routing-group-stop-1" type="checkbox"> stop</label></div>
+      <div class="cell"><label for="routing-group-weight-2">qwen3-v3 權重</label><input id="routing-group-weight-2" type="range" min="0" max="100" value="40"><label class="checkbox-label"><input id="routing-group-stop-2" type="checkbox" checked> stop</label></div>
     </div>
-    <pre class="y" id="rg-y"></pre>
+    <pre class="yaml" id="routing-group-yaml"></pre>
   </div>
 
   <h3>模型來源</h3>
@@ -842,16 +842,16 @@ footer{color:var(--dim);font-size:14px}
   </table></div>
 
   <h4 style="margin-top:22px">動畫：KV cache 一路往下溢出</h4>
-  <div class="fx" id="f-kv">
-    <div class="kvw">
-      <div class="tier g"><div class="th"><span>GPU HBM：vLLM 的 KV cache</span><span id="kv-gn"></span></div><div class="slots" id="kv-g"></div></div>
-      <div class="tier c"><div class="th"><span>CPU RAM：kvCacheOffloading.cpu: 10Gi</span><span id="kv-cn"></span></div><div class="slots" id="kv-c"></div></div>
-      <div class="tier d"><div class="th"><span>磁碟層：secondary pvc.ref kv-cache-pvc</span><span id="kv-dn"></span></div><div class="slots" id="kv-d"></div></div>
-      <p class="evc" id="kv-ev" aria-live="polite"></p>
+  <div class="figure-grid" id="figure-key-value-cache">
+    <div class="key-value-cache-panel">
+      <div class="tier gpu"><div class="tier-header"><span>GPU HBM：vLLM 的 KV cache</span><span id="key-value-cache-gpu-count"></span></div><div class="slots" id="key-value-cache-gpu"></div></div>
+      <div class="tier cpu"><div class="tier-header"><span>CPU RAM：kvCacheOffloading.cpu: 10Gi</span><span id="key-value-cache-cpu-count"></span></div><div class="slots" id="key-value-cache-cpu"></div></div>
+      <div class="tier disk"><div class="tier-header"><span>磁碟層：secondary pvc.ref kv-cache-pvc</span><span id="key-value-cache-disk-count"></span></div><div class="slots" id="key-value-cache-disk"></div></div>
+      <p class="event-caption" id="key-value-cache-event" aria-live="polite"></p>
     </div>
     <div>
-      <div class="ctl"><button type="button" data-a="prev">上一步</button><button type="button" data-a="play" aria-pressed="false">播放</button><button type="button" data-a="next">下一步</button></div>
-      <div class="stw"><div class="run"></div>
+      <div class="controls"><button type="button" data-action="previous">上一步</button><button type="button" data-action="play" aria-pressed="false">播放</button><button type="button" data-action="next">下一步</button></div>
+      <div class="steps-wrap"><div class="run"></div>
       <ol class="steps">
         <li><b>GPU 放滿</b>vLLM 先把 KV blocks 放在 GPU HBM。</li>
         <li><b>溢出到 CPU</b>OffloadingConnector 把較舊的 blocks 搬到 CPU RAM，淘汰策略是 evictionPolicy 指定的 lru 或 arc。</li>
@@ -905,328 +905,328 @@ footer{color:var(--dim);font-size:14px}
 
 <script>
 {
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=(s,r=document)=>r.querySelector(s);
-const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const safe=(name,fn)=>{try{fn()}catch(e){console.error(name,e)}};
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const query=(selector,scope=document)=>scope.querySelector(selector);
+const queryAll=(selector,scope=document)=>Array.from(scope.querySelectorAll(selector));
+const escapeHtml=value=>String(value).replace(/[&<>"']/g,character=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[character]);
+const safe=(name,setup)=>{try{setup()}catch(error){console.error(name,error)}};
 
-function stepper(root,render,ms){
-  const list=$('ol.steps',root);
-  const items=$$(':scope > li',list);
-  const n=items.length;
-  const run=$('.run',root);
-  const play=$('[data-a=play]',root);
-  let i=0,timer=0,on=false,touched=false;
-  const place=()=>{if(!run)return;const li=items[i];run.style.top=(list.offsetTop+li.offsetTop)+'px';run.style.height=li.offsetHeight+'px'};
-  const go=k=>{i=(k+n)%n;items.forEach((li,j)=>{li.classList.toggle('on',j===i);if(j===i)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});place();try{render(i)}catch(e){console.error(e)}};
-  const halt=()=>{on=false;clearInterval(timer);play.textContent='播放';play.setAttribute('aria-pressed','false')};
-  const start=()=>{if(on)return;on=true;play.textContent='暫停';play.setAttribute('aria-pressed','true');timer=setInterval(()=>go(i+1),ms)};
-  $('[data-a=prev]',root).addEventListener('click',()=>{touched=true;halt();go(i-1)});
-  $('[data-a=next]',root).addEventListener('click',()=>{touched=true;halt();go(i+1)});
-  play.addEventListener('click',()=>{touched=true;if(on)halt();else{go(i+1);start()}});
-  items.forEach((li,j)=>{li.tabIndex=0;li.addEventListener('click',()=>{touched=true;halt();go(j)});li.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();touched=true;halt();go(j)}})});
-  const stepsRO=new ResizeObserver(place);stepsRO.observe(list);
+function stepper(root,render,interval){
+  const list=query('ol.steps',root);
+  const items=queryAll(':scope > li',list);
+  const count=items.length;
+  const run=query('.run',root);
+  const play=query('[data-action=play]',root);
+  let current=0,timer=0,playing=false,touched=false;
+  const place=()=>{if(!run)return;const item=items[current];run.style.top=(list.offsetTop+item.offsetTop)+'px';run.style.height=item.offsetHeight+'px'};
+  const go=target=>{current=(target+count)%count;items.forEach((item,itemIndex)=>{item.classList.toggle('on',itemIndex===current);if(itemIndex===current)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current')});place();try{render(current)}catch(error){console.error(error)}};
+  const halt=()=>{playing=false;clearInterval(timer);play.textContent='播放';play.setAttribute('aria-pressed','false')};
+  const start=()=>{if(playing)return;playing=true;play.textContent='暫停';play.setAttribute('aria-pressed','true');timer=setInterval(()=>go(current+1),interval)};
+  query('[data-action=previous]',root).addEventListener('click',()=>{touched=true;halt();go(current-1)});
+  query('[data-action=next]',root).addEventListener('click',()=>{touched=true;halt();go(current+1)});
+  play.addEventListener('click',()=>{touched=true;if(playing)halt();else{go(current+1);start()}});
+  items.forEach((item,itemIndex)=>{item.tabIndex=0;item.addEventListener('click',()=>{touched=true;halt();go(itemIndex)});item.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();touched=true;halt();go(itemIndex)}})});
+  const stepsResizeObserver=new ResizeObserver(place);stepsResizeObserver.observe(list);
   go(0);
-  if(!RM&&'IntersectionObserver' in window){const stepsIO=new IntersectionObserver(es=>{for(const en of es){if(en.isIntersecting){if(!touched)start()}else halt()}},{threshold:.35});stepsIO.observe(root)}
+  if(!reducedMotion&&'IntersectionObserver' in window){const stepsIntersectionObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){if(!touched)start()}else halt()}},{threshold:.35});stepsIntersectionObserver.observe(root)}
 }
 
-function mover(tok){
-  let gen=0;
-  const seg=(p,rev,dur,g)=>new Promise(res=>{
-    const L=p.getTotalLength();
-    const set=u=>{const q=p.getPointAtLength(u*L);tok.setAttribute('transform','translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+')')};
-    if(RM||dur<=1){set(rev?0:1);res();return}
-    const t0=performance.now();
-    const f=t=>{if(g!==gen){res();return}const k=Math.min(1,(t-t0)/dur);const e=k<.5?2*k*k:1-((2-2*k)**2)/2;set(rev?1-e:e);if(k<1)requestAnimationFrame(f);else res()};
-    requestAnimationFrame(f);
+function mover(token){
+  let generation=0;
+  const segment=(path,reverse,duration,runGeneration)=>new Promise(resolve=>{
+    const totalLength=path.getTotalLength();
+    const set=progress=>{const point=path.getPointAtLength(progress*totalLength);token.setAttribute('transform','translate('+point.x.toFixed(1)+' '+point.y.toFixed(1)+')')};
+    if(reducedMotion||duration<=1){set(reverse?0:1);resolve();return}
+    const startTime=performance.now();
+    const tick=time=>{if(runGeneration!==generation){resolve();return}const fraction=Math.min(1,(time-startTime)/duration);const eased=fraction<.5?2*fraction*fraction:1-((2-2*fraction)**2)/2;set(reverse?1-eased:eased);if(fraction<1)requestAnimationFrame(tick);else resolve()};
+    requestAnimationFrame(tick);
   });
   return{
-    go:async(list,dur)=>{const g=++gen;tok.style.opacity=1;for(const [p,rev] of list){if(g!==gen)return;await seg(p,rev,dur||950,g)}},
-    hide:()=>{gen++;tok.style.opacity=0}
+    go:async(list,duration)=>{const runGeneration=++generation;token.style.opacity=1;for(const [path,reverse] of list){if(runGeneration!==generation)return;await segment(path,reverse,duration||950,runGeneration)}},
+    hide:()=>{generation++;token.style.opacity=0}
   };
 }
 
 safe('flow',()=>{
-  const root=$('#f-flow');const P=id=>$('#'+id,root);
-  const tok=mover(P('f-tok'));
-  const els=['fb-client','fb-gw','fb-epp','fb-pa','fb-pb','fb-pc','fl-1','fl-2','fl-4'].map(P);
-  const hl=ids=>els.forEach(e=>e.classList.toggle('hl',ids.includes(e.id)));
-  const V={a:[.10,.30],b:[.85,.45],c:[.20,.85]};
-  for(const k in V){P('fp-'+k).style.transform='scaleX('+V[k][0]+')';P('fq-'+k).style.transform='scaleX('+V[k][1]+')'}
-  const sc=$$('.sc',root);const st=P('f-st');
-  const ST=['等待請求','等待請求','收到 ext-proc 請求','篩選 → 打分 → 挑選','回覆：pod-b 10.0.3.17:8000','等待下一個請求','等待下一個請求'];
-  stepper(root,i=>{
-    sc.forEach(e=>e.classList.toggle('on',i===3||i===4));
-    st.textContent=ST[i];
-    if(i===0){hl(['fb-client','fl-1']);tok.go([[P('fl-1'),0]])}
-    if(i===1){hl(['fb-gw']);tok.go([[P('fl-1'),0]],1)}
-    if(i===2){hl(['fb-gw','fb-epp','fl-2']);tok.go([[P('fl-2'),0]])}
-    if(i===3){hl(['fb-epp','fb-pb']);tok.go([[P('fl-2'),0]],1)}
-    if(i===4){hl(['fb-epp','fb-gw','fl-2','fb-pb']);tok.go([[P('fl-2'),1]])}
-    if(i===5){hl(['fb-gw','fl-4','fb-pb']);tok.go([[P('fl-4'),0]],1200)}
-    if(i===6){hl(['fb-pb','fl-4','fl-1','fb-client']);tok.go([[P('fl-4'),1],[P('fl-1'),1]],850)}
+  const root=query('#figure-flow');const byId=identifier=>query('#'+identifier,root);
+  const token=mover(byId('flow-token'));
+  const elements=['flow-box-client','flow-box-gateway','flow-box-endpoint-picker','flow-box-pod-a','flow-box-pod-b','flow-box-pod-c','flow-line-1','flow-line-2','flow-line-4'].map(byId);
+  const highlight=identifiers=>elements.forEach(element=>element.classList.toggle('highlight',identifiers.includes(element.id)));
+  const BAR_VALUES={a:[.10,.30],b:[.85,.45],c:[.20,.85]};
+  for(const pod in BAR_VALUES){byId('flow-prefix-bar-pod-'+pod).style.transform='scaleX('+BAR_VALUES[pod][0]+')';byId('flow-load-bar-pod-'+pod).style.transform='scaleX('+BAR_VALUES[pod][1]+')'}
+  const scores=queryAll('.score',root);const statusText=byId('flow-status');
+  const STATUS_TEXTS=['等待請求','等待請求','收到 ext-proc 請求','篩選 → 打分 → 挑選','回覆：pod-b 10.0.3.17:8000','等待下一個請求','等待下一個請求'];
+  stepper(root,step=>{
+    scores.forEach(element=>element.classList.toggle('on',step===3||step===4));
+    statusText.textContent=STATUS_TEXTS[step];
+    if(step===0){highlight(['flow-box-client','flow-line-1']);token.go([[byId('flow-line-1'),0]])}
+    if(step===1){highlight(['flow-box-gateway']);token.go([[byId('flow-line-1'),0]],1)}
+    if(step===2){highlight(['flow-box-gateway','flow-box-endpoint-picker','flow-line-2']);token.go([[byId('flow-line-2'),0]])}
+    if(step===3){highlight(['flow-box-endpoint-picker','flow-box-pod-b']);token.go([[byId('flow-line-2'),0]],1)}
+    if(step===4){highlight(['flow-box-endpoint-picker','flow-box-gateway','flow-line-2','flow-box-pod-b']);token.go([[byId('flow-line-2'),1]])}
+    if(step===5){highlight(['flow-box-gateway','flow-line-4','flow-box-pod-b']);token.go([[byId('flow-line-4'),0]],1200)}
+    if(step===6){highlight(['flow-box-pod-b','flow-line-4','flow-line-1','flow-box-client']);token.go([[byId('flow-line-4'),1],[byId('flow-line-1'),1]],850)}
   },3400);
 });
 
-safe('rails',()=>{stepper($('#f-rc'),()=>{},2200);stepper($('#f-rd'),()=>{},2600)});
+safe('rails',()=>{stepper(query('#figure-reconcile'),()=>{},2200);stepper(query('#figure-reconcile-deletion'),()=>{},2600)});
 
 safe('merge',()=>{
-  const root=$('#f-mg');
+  const root=query('#figure-merge');
   const ROWS=[
-    {f:'main 容器 image',v:['registry.example.com/vllm:custom','ghcr.io/llm-d/llm-d-cuda:v0.9.0','','']},
-    {f:'main 容器 command',v:['','bash -c "… exec vllm serve /mnt/models …"','','']},
-    {f:'vLLM 模型名稱參數',v:['','--served-model-name {{ .Spec.Model.Name }}','',''],r:'--served-model-name qwen3'},
-    {f:'resources.limits',v:['','','cpu: "8"','nvidia.com/gpu: "1"'],m:1},
-    {f:'replicas',v:['','','2','3']},
-    {f:'model.uri',v:['','','','hf://Qwen/Qwen3-8B']},
-    {f:'EPP 容器 image',v:['','llm-d-router-endpoint-picker:v1.0.0','','']},
-    {f:'InferencePool 名稱',v:['','{{ ChildName .ObjectMeta.Name "-inference-pool" }}','',''],r:'qwen3-inference-pool'}
+    {field:'main 容器 image',values:['registry.example.com/vllm:custom','ghcr.io/llm-d/llm-d-cuda:v0.9.0','','']},
+    {field:'main 容器 command',values:['','bash -c "… exec vllm serve /mnt/models …"','','']},
+    {field:'vLLM 模型名稱參數',values:['','--served-model-name {{ .Spec.Model.Name }}','',''],rendered:'--served-model-name qwen3'},
+    {field:'resources.limits',values:['','','cpu: "8"','nvidia.com/gpu: "1"'],mergeByKey:1},
+    {field:'replicas',values:['','','2','3']},
+    {field:'model.uri',values:['','','','hf://Qwen/Qwen3-8B']},
+    {field:'EPP 容器 image',values:['','llm-d-router-endpoint-picker:v1.0.0','','']},
+    {field:'InferencePool 名稱',values:['','{{ ChildName .ObjectMeta.Name "-inference-pool" }}','',''],rendered:'qwen3-inference-pool'}
   ];
-  const tag=l=>'<span class="src s'+l+'">'+'①②③④'[l]+'</span>';
-  $('#mg tbody',root).innerHTML=ROWS.map((row,ri)=>'<tr><th scope="row">'+esc(row.f)+'</th>'+row.v.map((x,l)=>'<td class="lc" data-l="'+l+'">'+(x?'<code>'+esc(x)+'</code>':'<span class="na">—</span>')+'</td>').join('')+'<td class="res" id="mr'+ri+'"></td></tr>').join('');
-  const cells=$$('.lc',root);const st=$('#mgst',root);
-  stepper(root,s=>{
-    const top=Math.min(s,3);
-    cells.forEach(td=>td.classList.toggle('vis',+td.dataset.l<=top));
-    ROWS.forEach((row,ri)=>{
-      let h='';
-      if(row.m){h=row.v.map((x,l)=>l<=top&&x?tag(l)+'<code>'+esc(x)+'</code>':'').filter(Boolean).join('<br>')}
-      else{let l=-1;for(let k=0;k<=top;k++)if(row.v[k])l=k;if(l>=0){const val=s>=4&&row.r?row.r:row.v[l];h=tag(l)+'<code>'+esc(val)+'</code>';if(ri===0&&l===1)h+='<span class="nt">① 的 image 被 ② 蓋掉</span>'}}
-      if(!h)h='<span class="na">—</span>';
-      const td=$('#mr'+ri,root);
-      if(td.dataset.h!==h){td.dataset.h=h;td.innerHTML=h;if(!RM){td.classList.remove('flash');void td.offsetWidth;td.classList.add('flash')}}
+  const tag=layer=>'<span class="source source-'+layer+'">'+'①②③④'[layer]+'</span>';
+  query('#merge-table tbody',root).innerHTML=ROWS.map((row,rowIndex)=>'<tr><th scope="row">'+escapeHtml(row.field)+'</th>'+row.values.map((value,layer)=>'<td class="layer-cell" data-layer="'+layer+'">'+(value?'<code>'+escapeHtml(value)+'</code>':'<span class="not-applicable">—</span>')+'</td>').join('')+'<td class="result" id="merge-result-'+rowIndex+'"></td></tr>').join('');
+  const cells=queryAll('.layer-cell',root);const statusBlock=query('#merge-status',root);
+  stepper(root,step=>{
+    const top=Math.min(step,3);
+    cells.forEach(cell=>cell.classList.toggle('visible',+cell.dataset.layer<=top));
+    ROWS.forEach((row,rowIndex)=>{
+      let html='';
+      if(row.mergeByKey){html=row.values.map((value,layer)=>layer<=top&&value?tag(layer)+'<code>'+escapeHtml(value)+'</code>':'').filter(Boolean).join('<br>')}
+      else{let layer=-1;for(let candidate=0;candidate<=top;candidate++)if(row.values[candidate])layer=candidate;if(layer>=0){const value=step>=4&&row.rendered?row.rendered:row.values[layer];html=tag(layer)+'<code>'+escapeHtml(value)+'</code>';if(rowIndex===0&&layer===1)html+='<span class="override-note">① 的 image 被 ② 蓋掉</span>'}}
+      if(!html)html='<span class="not-applicable">—</span>';
+      const cell=query('#merge-result-'+rowIndex,root);
+      if(cell.dataset.html!==html){cell.dataset.html=html;cell.innerHTML=html;if(!reducedMotion){cell.classList.remove('flash');void cell.offsetWidth;cell.classList.add('flash')}}
     });
-    st.classList.toggle('show',s===5);
+    statusBlock.classList.toggle('show',step===5);
   },3600);
 });
 
-safe('topo',()=>{
-  const root=$('#f-topo');
-  const ORDER=['tls','ds','sa2','lws','sa1','dep','depP','svc','esa','epp','esvc','pool','route'];
-  const OBJ={tls:[['v1.Secret','qwen3-kserve-self-signed-certs']],ds:[['v1.DisaggregatedSet','qwen3-kserve-pd']],sa2:[['v1.ServiceAccount','qwen3-kserve-mn']],lws:[['v1.LeaderWorkerSet','qwen3-kserve-mn']],sa1:[['v1.ServiceAccount','qwen3-kserve'],['v1.Role','qwen3-kserve-role'],['v1.RoleBinding','qwen3-kserve-rb']],dep:[['v1.Deployment','qwen3-kserve']],depP:[['v1.Deployment','qwen3-kserve-prefill']],svc:[['v1.Service','qwen3-kserve-workload-svc']],esa:[['v1.ServiceAccount','qwen3-epp-sa'],['v1.ClusterRoleBinding','demo-qwen3-epp-auth-rb'],['v1.Role','qwen3-epp-role'],['v1.RoleBinding','qwen3-epp-rb']],epp:[['v1.Deployment','qwen3-kserve-router-scheduler']],esvc:[['v1.Service','qwen3-epp-service']],pool:[['v1.InferencePool','qwen3-inference-pool']],route:[['v1.HTTPRoute','qwen3-kserve-route']]};
-  const SETS={single:['tls','dep','svc','esa','epp','esvc','pool','route'],multi:['tls','sa2','lws','svc','esa','epp','esvc','pool','route'],pd:['tls','sa1','dep','depP','svc','esa','epp','esvc','pool','route'],pdds:['tls','ds','sa1','svc','esa','epp','esvc','pool','route'],ref:['tls','dep','svc','route'],stop:[]};
-  const LABEL={single:'單節點',multi:'多節點（LWS）',pd:'P/D 分離',pdds:'P/D 用 DisaggregatedSet',ref:'外部 InferencePool',stop:'stop'};
+safe('topology',()=>{
+  const root=query('#figure-topology');
+  const ORDER=['tls','disaggregatedSet','multiNodeServiceAccount','leaderWorkerSet','routingServiceAccount','deployment','prefillDeployment','service','endpointPickerServiceAccount','endpointPickerDeployment','endpointPickerService','pool','route'];
+  const OBJECTS={tls:[['v1.Secret','qwen3-kserve-self-signed-certs']],disaggregatedSet:[['v1.DisaggregatedSet','qwen3-kserve-pd']],multiNodeServiceAccount:[['v1.ServiceAccount','qwen3-kserve-mn']],leaderWorkerSet:[['v1.LeaderWorkerSet','qwen3-kserve-mn']],routingServiceAccount:[['v1.ServiceAccount','qwen3-kserve'],['v1.Role','qwen3-kserve-role'],['v1.RoleBinding','qwen3-kserve-rb']],deployment:[['v1.Deployment','qwen3-kserve']],prefillDeployment:[['v1.Deployment','qwen3-kserve-prefill']],service:[['v1.Service','qwen3-kserve-workload-svc']],endpointPickerServiceAccount:[['v1.ServiceAccount','qwen3-epp-sa'],['v1.ClusterRoleBinding','demo-qwen3-epp-auth-rb'],['v1.Role','qwen3-epp-role'],['v1.RoleBinding','qwen3-epp-rb']],endpointPickerDeployment:[['v1.Deployment','qwen3-kserve-router-scheduler']],endpointPickerService:[['v1.Service','qwen3-epp-service']],pool:[['v1.InferencePool','qwen3-inference-pool']],route:[['v1.HTTPRoute','qwen3-kserve-route']]};
+  const SETS={singleNode:['tls','deployment','service','endpointPickerServiceAccount','endpointPickerDeployment','endpointPickerService','pool','route'],multiNode:['tls','multiNodeServiceAccount','leaderWorkerSet','service','endpointPickerServiceAccount','endpointPickerDeployment','endpointPickerService','pool','route'],prefillDecode:['tls','routingServiceAccount','deployment','prefillDeployment','service','endpointPickerServiceAccount','endpointPickerDeployment','endpointPickerService','pool','route'],prefillDecodeDisaggregatedSet:['tls','disaggregatedSet','routingServiceAccount','service','endpointPickerServiceAccount','endpointPickerDeployment','endpointPickerService','pool','route'],externalPool:['tls','deployment','service','route'],stop:[]};
+  const LABEL={singleNode:'單節點',multiNode:'多節點（LWS）',prefillDecode:'P/D 分離',prefillDecodeDisaggregatedSet:'P/D 用 DisaggregatedSet',externalPool:'外部 InferencePool',stop:'stop'};
   const NOTE={
-    single:'預設拓撲：一個 Deployment 跑 vLLM，EPP 從 InferencePool 選 pod。單節點沒有 routing sidecar，所以不建立 workload 的 ServiceAccount。',
-    multi:'spec.worker 出現：同一輪先處理 LWS（連同它的 ServiceAccount），再刪掉單節點的 Deployment。leader 跑 vLLM API server，worker 加入同一個推論引擎。',
-    pd:'spec.prefill 出現：多一個 prefill Deployment。decode pod 帶 routing sidecar，所以建立 ServiceAccount、Role、RoleBinding，讓 sidecar 能讀 pods 與 InferencePool。',
-    pdds:'feature gate 開啟且 CRD 存在：兩個 Deployment 改由一個 DisaggregatedSet 取代。舊 workload 立刻刪除，新 pod 就緒前服務中斷。',
-    ref:'scheduler.pool.ref 指向外部 InferencePool：KServe 不再管理 EPP，相關物件全部刪除；HTTPRoute 改指向外部 pool。',
+    singleNode:'預設拓撲：一個 Deployment 跑 vLLM，EPP 從 InferencePool 選 pod。單節點沒有 routing sidecar，所以不建立 workload 的 ServiceAccount。',
+    multiNode:'spec.worker 出現：同一輪先處理 LWS（連同它的 ServiceAccount），再刪掉單節點的 Deployment。leader 跑 vLLM API server，worker 加入同一個推論引擎。',
+    prefillDecode:'spec.prefill 出現：多一個 prefill Deployment。decode pod 帶 routing sidecar，所以建立 ServiceAccount、Role、RoleBinding，讓 sidecar 能讀 pods 與 InferencePool。',
+    prefillDecodeDisaggregatedSet:'feature gate 開啟且 CRD 存在：兩個 Deployment 改由一個 DisaggregatedSet 取代。舊 workload 立刻刪除，新 pod 就緒前服務中斷。',
+    externalPool:'scheduler.pool.ref 指向外部 InferencePool：KServe 不再管理 EPP，相關物件全部刪除；HTTPRoute 改指向外部 pool。',
     stop:'加上 serving.kserve.io/stop: "true"：每種子資源都走刪除分支。服務本身與使用者自帶的資源保留，拿掉 annotation 就全部重建。'
   };
-  const chips={};$$('.chip',root).forEach(c=>{chips[c.dataset.k]=c});
-  const log=$('#tlog',root),note=$('#tnote',root),head=$('#tloghead',root);
-  const btns=$$('.seg button',root);
-  let cur=null,gen=0;
-  const line=(c,o)=>'<li><span class="ev '+(c?'c':'d')+'">'+(c?'Created':'Deleted')+'</span>'+esc(o[0])+' '+esc(o[0]==='v1.ClusterRoleBinding'?o[1]:'demo/'+o[1])+'</li>';
-  function set(t){
-    const g=++gen;const prev=new Set(cur?SETS[cur]:[]);const next=new Set(SETS[t]);
-    btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false'));
-    const evs=[];
-    for(const k of ORDER){
-      const c=chips[k];const was=prev.has(k),is=next.has(k);
-      c.classList.remove('in','out');
-      if(is&&!was){c.classList.remove('off');void c.offsetWidth;c.classList.add('in');OBJ[k].forEach(o=>evs.push(line(1,o)))}
-      else if(!is&&was){c.classList.add('out');OBJ[k].forEach(o=>evs.push(line(0,o)));setTimeout(()=>{if(g===gen){c.classList.remove('out');c.classList.add('off')}},RM?0:900)}
-      else if(is)c.classList.remove('off');
-      else c.classList.add('off');
+  const chips={};queryAll('.chip',root).forEach(chip=>{chips[chip.dataset.resource]=chip});
+  const log=query('#topology-log',root),note=query('#topology-note',root),heading=query('#topology-log-heading',root);
+  const buttons=queryAll('.segmented-control button',root);
+  let current=null,generation=0;
+  const line=(created,resource)=>'<li><span class="event '+(created?'created':'deleted')+'">'+(created?'Created':'Deleted')+'</span>'+escapeHtml(resource[0])+' '+escapeHtml(resource[0]==='v1.ClusterRoleBinding'?resource[1]:'demo/'+resource[1])+'</li>';
+  function set(topology){
+    const runGeneration=++generation;const previous=new Set(current?SETS[current]:[]);const next=new Set(SETS[topology]);
+    buttons.forEach(button=>button.setAttribute('aria-pressed',button.dataset.topology===topology?'true':'false'));
+    const events=[];
+    for(const resourceKey of ORDER){
+      const chip=chips[resourceKey];const was=previous.has(resourceKey),is=next.has(resourceKey);
+      chip.classList.remove('in','out');
+      if(is&&!was){chip.classList.remove('off');void chip.offsetWidth;chip.classList.add('in');OBJECTS[resourceKey].forEach(resource=>events.push(line(1,resource)))}
+      else if(!is&&was){chip.classList.add('out');OBJECTS[resourceKey].forEach(resource=>events.push(line(0,resource)));setTimeout(()=>{if(runGeneration===generation){chip.classList.remove('out');chip.classList.add('off')}},reducedMotion?0:900)}
+      else if(is)chip.classList.remove('off');
+      else chip.classList.add('off');
     }
-    head.textContent=cur?'切換到「'+LABEL[t]+'」後的 Event':'首次建立「'+LABEL[t]+'」時的 Event';
-    note.textContent=NOTE[t];
-    log.innerHTML=evs.length?'':'<li>沒有變化</li>';
-    evs.forEach((h,j)=>setTimeout(()=>{if(g===gen)log.insertAdjacentHTML('beforeend',h)},RM?0:j*140));
-    cur=t;
+    heading.textContent=current?'切換到「'+LABEL[topology]+'」後的 Event':'首次建立「'+LABEL[topology]+'」時的 Event';
+    note.textContent=NOTE[topology];
+    log.innerHTML=events.length?'':'<li>沒有變化</li>';
+    events.forEach((html,eventIndex)=>setTimeout(()=>{if(runGeneration===generation)log.insertAdjacentHTML('beforeend',html)},reducedMotion?0:eventIndex*140));
+    current=topology;
   }
-  btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.t)));
-  set('single');
+  buttons.forEach(button=>button.addEventListener('click',()=>set(button.dataset.topology)));
+  set('singleNode');
 });
 
 safe('pod',()=>{
-  const root=$('#f-pod');const P=id=>$('#'+id,root);
-  const L1=['KSERVE_INFER_ROCE 未啟用：略過 RoCE 偵測','偵測 vLLM 版本：改用 --disable-access-log-for-endpoints','exec vllm serve /mnt/models --served-model-name qwen3 publishers/demo/models/qwen3 --port 8000'];
-  const S=[
-    {ph:'Pending',node:'尚未排程',ib:0,it:'等待',mb:0,mt:'等待',lg:[],c:0},
-    {ph:'Pending',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:0,it:'等待',mb:0,mt:'等待',lg:[],c:0},
-    {ph:'Init:0/1',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:1,it:'下載 hf://Qwen/Qwen3-8B',mb:0,mt:'等待 init 完成',lg:[],c:0},
-    {ph:'Running',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:1,it:'Completed',mb:.15,mt:'執行啟動腳本',lg:L1,c:0},
-    {ph:'Running',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:1,it:'Completed',mb:.85,mt:'載入權重、配置 KV cache',lg:L1.concat(['startupProbe：GET /health 尚未回應']),c:0},
-    {ph:'Running · Ready',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:1,it:'Completed',mb:1,mt:'API server 就緒',lg:L1.concat(['startupProbe：GET /health 尚未回應','readinessProbe：GET /health → 200']),c:1},
-    {ph:'Running · Ready',node:'gpu-node-3 · nvidia.com/gpu: 1',ib:1,it:'Completed',mb:1,mt:'API server 就緒',lg:L1.concat(['readinessProbe：GET /health → 200']),c:5}
+  const root=query('#figure-pod');const byId=identifier=>query('#'+identifier,root);
+  const STARTUP_LOG=['KSERVE_INFER_ROCE 未啟用：略過 RoCE 偵測','偵測 vLLM 版本：改用 --disable-access-log-for-endpoints','exec vllm serve /mnt/models --served-model-name qwen3 publishers/demo/models/qwen3 --port 8000'];
+  const STATES=[
+    {phase:'Pending',node:'尚未排程',initBar:0,initText:'等待',mainBar:0,mainText:'等待',log:[],trueConditions:0},
+    {phase:'Pending',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:0,initText:'等待',mainBar:0,mainText:'等待',log:[],trueConditions:0},
+    {phase:'Init:0/1',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:1,initText:'下載 hf://Qwen/Qwen3-8B',mainBar:0,mainText:'等待 init 完成',log:[],trueConditions:0},
+    {phase:'Running',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:1,initText:'Completed',mainBar:.15,mainText:'執行啟動腳本',log:STARTUP_LOG,trueConditions:0},
+    {phase:'Running',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:1,initText:'Completed',mainBar:.85,mainText:'載入權重、配置 KV cache',log:STARTUP_LOG.concat(['startupProbe：GET /health 尚未回應']),trueConditions:0},
+    {phase:'Running · Ready',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:1,initText:'Completed',mainBar:1,mainText:'API server 就緒',log:STARTUP_LOG.concat(['startupProbe：GET /health 尚未回應','readinessProbe：GET /health → 200']),trueConditions:1},
+    {phase:'Running · Ready',node:'gpu-node-3 · nvidia.com/gpu: 1',initBar:1,initText:'Completed',mainBar:1,mainText:'API server 就緒',log:STARTUP_LOG.concat(['readinessProbe：GET /health → 200']),trueConditions:5}
   ];
-  let tm=[];
-  stepper(root,i=>{
-    tm.forEach(clearTimeout);tm=[];
-    const s=S[i];
-    const ph=P('ps-ph');ph.textContent=s.ph;ph.className='pill'+(i>=5?' r':'');
-    P('ps-node').textContent=s.node;
-    P('ps-ib').style.transform='scaleX('+s.ib+')';P('ps-it').textContent=s.it;
-    P('ps-mb').style.transform='scaleX('+s.mb+')';P('ps-mt').textContent=s.mt;
-    const lg=P('ps-lg');lg.textContent='';
-    s.lg.forEach((l,j)=>tm.push(setTimeout(()=>{lg.textContent+=(lg.textContent?'\n':'')+l},RM?0:j*420)));
-    for(let k=0;k<5;k++){const e=P('pc-'+k);const on=k<s.c;e.className='cd'+(on?' t':'');$('small',e).textContent=on?'True':''}
+  let timers=[];
+  stepper(root,step=>{
+    timers.forEach(clearTimeout);timers=[];
+    const state=STATES[step];
+    const phase=byId('pod-phase');phase.textContent=state.phase;phase.className='pill'+(step>=5?' ready':'');
+    byId('pod-node').textContent=state.node;
+    byId('pod-init-bar').style.transform='scaleX('+state.initBar+')';byId('pod-init-text').textContent=state.initText;
+    byId('pod-main-bar').style.transform='scaleX('+state.mainBar+')';byId('pod-main-text').textContent=state.mainText;
+    const log=byId('pod-log');log.textContent='';
+    state.log.forEach((line,lineIndex)=>timers.push(setTimeout(()=>{log.textContent+=(log.textContent?'\n':'')+line},reducedMotion?0:lineIndex*420)));
+    for(let conditionIndex=0;conditionIndex<5;conditionIndex++){const element=byId('pod-condition-'+conditionIndex);const isTrue=conditionIndex<state.trueConditions;element.className='condition'+(isTrue?' true':'');query('small',element).textContent=isTrue?'True':''}
   },3800);
 });
 
-safe('epp',()=>{
-  const root=$('#f-epp');
-  const rows=$$('.er',root);const pri=$$('.pri li',root);
-  const old=$('#ep-old',root),nw=$('#ep-new',root);
-  let tm=[];
-  stepper(root,i=>{
-    tm.forEach(clearTimeout);tm=[];
-    rows.forEach(r=>{const s=+r.dataset.s;r.classList.toggle('vis',s<=i);r.classList.remove('new');if(s===i){void r.offsetWidth;r.classList.add('new')}});
-    pri.forEach(li=>li.classList.remove('chk','hit'));
-    if(i===2){tm.push(setTimeout(()=>pri[0].classList.add('chk'),RM?0:350));tm.push(setTimeout(()=>{pri[0].classList.remove('chk');pri[0].classList.add('hit')},RM?0:1000))}
-    if(i>2)pri[0].classList.add('hit');
-    old.className='pd';old.textContent='EPP pod（v1.0.0）';
-    nw.className='pd hide';nw.textContent='新 pod';
-    if(i===5){
-      tm.push(setTimeout(()=>{old.className='pd term';old.textContent='舊 pod：preStop sleep 15s 後結束'},RM?0:400));
-      tm.push(setTimeout(()=>{nw.className='pd';nw.textContent='新 pod：啟動中'},RM?0:1500));
-      tm.push(setTimeout(()=>{nw.className='pd up';nw.textContent='新 pod：Ready（gRPC :9003）'},RM?0:2700));
+safe('endpoint-picker',()=>{
+  const root=query('#figure-endpoint-picker');
+  const rows=queryAll('.shelf-row',root);const priorities=queryAll('.priority-list li',root);
+  const oldPod=query('#endpoint-picker-old-pod',root),newPod=query('#endpoint-picker-new-pod',root);
+  let timers=[];
+  stepper(root,step=>{
+    timers.forEach(clearTimeout);timers=[];
+    rows.forEach(row=>{const rowStep=+row.dataset.step;row.classList.toggle('visible',rowStep<=step);row.classList.remove('new');if(rowStep===step){void row.offsetWidth;row.classList.add('new')}});
+    priorities.forEach(item=>item.classList.remove('checking','hit'));
+    if(step===2){timers.push(setTimeout(()=>priorities[0].classList.add('checking'),reducedMotion?0:350));timers.push(setTimeout(()=>{priorities[0].classList.remove('checking');priorities[0].classList.add('hit')},reducedMotion?0:1000))}
+    if(step>2)priorities[0].classList.add('hit');
+    oldPod.className='pod-chip';oldPod.textContent='EPP pod（v1.0.0）';
+    newPod.className='pod-chip hide';newPod.textContent='新 pod';
+    if(step===5){
+      timers.push(setTimeout(()=>{oldPod.className='pod-chip terminating';oldPod.textContent='舊 pod：preStop sleep 15s 後結束'},reducedMotion?0:400));
+      timers.push(setTimeout(()=>{newPod.className='pod-chip';newPod.textContent='新 pod：啟動中'},reducedMotion?0:1500));
+      timers.push(setTimeout(()=>{newPod.className='pod-chip up';newPod.textContent='新 pod：Ready（gRPC :9003）'},reducedMotion?0:2700));
     }
   },3800);
 });
 
-safe('pd',()=>{
-  const root=$('#f-pd');const P=id=>$('#'+id,root);
-  const tok=mover(P('pd-tok')),kv=mover(P('pd-kv'));
-  const els=['pb-gw','pb-epp','pb-pa','pb-sc','pb-vl','pb-pf','pb-df','pl-1','pl-2','pl-3','pl-4','pl-5'].map(P);
-  const hl=ids=>els.forEach(e=>e.classList.toggle('hl',ids.includes(e.id)));
-  stepper(root,i=>{
-    if(i!==4)kv.hide();
-    if(i===0){hl(['pb-gw','pb-epp','pl-1','pb-pa','pb-sc']);tok.go([[P('pl-1'),0],[P('pl-1'),1]],800)}
-    if(i===1){hl(['pb-gw','pl-2','pb-sc']);tok.go([[P('pl-2'),0]],1200)}
-    if(i===2){hl(['pb-sc','pl-3','pb-pa']);tok.go([[P('pl-3'),0],[P('pl-3'),1]],850)}
-    if(i===3){hl(['pb-sc','pl-5','pb-vl']);tok.go([[P('pl-5'),0]],700)}
-    if(i===4){hl(['pb-pa','pl-4','pb-vl']);tok.go([[P('pl-5'),0]],1);kv.go([[P('pl-4'),0]],1500)}
-    if(i===5){hl(['pb-vl','pl-5','pl-2','pb-gw']);tok.go([[P('pl-5'),1],[P('pl-2'),1]],900)}
-    if(i===6){hl(['pb-pf','pb-df']);tok.hide()}
+safe('prefill-decode',()=>{
+  const root=query('#figure-prefill-decode');const byId=identifier=>query('#'+identifier,root);
+  const token=mover(byId('prefill-decode-token')),keyValueBlocks=mover(byId('prefill-decode-key-value-blocks'));
+  const elements=['prefill-decode-box-gateway','prefill-decode-box-endpoint-picker','prefill-decode-box-prefill-a','prefill-decode-box-sidecar','prefill-decode-box-vllm','prefill-decode-frame-prefill','prefill-decode-frame-decode','prefill-decode-line-1','prefill-decode-line-2','prefill-decode-line-3','prefill-decode-line-4','prefill-decode-line-5'].map(byId);
+  const highlight=identifiers=>elements.forEach(element=>element.classList.toggle('highlight',identifiers.includes(element.id)));
+  stepper(root,step=>{
+    if(step!==4)keyValueBlocks.hide();
+    if(step===0){highlight(['prefill-decode-box-gateway','prefill-decode-box-endpoint-picker','prefill-decode-line-1','prefill-decode-box-prefill-a','prefill-decode-box-sidecar']);token.go([[byId('prefill-decode-line-1'),0],[byId('prefill-decode-line-1'),1]],800)}
+    if(step===1){highlight(['prefill-decode-box-gateway','prefill-decode-line-2','prefill-decode-box-sidecar']);token.go([[byId('prefill-decode-line-2'),0]],1200)}
+    if(step===2){highlight(['prefill-decode-box-sidecar','prefill-decode-line-3','prefill-decode-box-prefill-a']);token.go([[byId('prefill-decode-line-3'),0],[byId('prefill-decode-line-3'),1]],850)}
+    if(step===3){highlight(['prefill-decode-box-sidecar','prefill-decode-line-5','prefill-decode-box-vllm']);token.go([[byId('prefill-decode-line-5'),0]],700)}
+    if(step===4){highlight(['prefill-decode-box-prefill-a','prefill-decode-line-4','prefill-decode-box-vllm']);token.go([[byId('prefill-decode-line-5'),0]],1);keyValueBlocks.go([[byId('prefill-decode-line-4'),0]],1500)}
+    if(step===5){highlight(['prefill-decode-box-vllm','prefill-decode-line-5','prefill-decode-line-2','prefill-decode-box-gateway']);token.go([[byId('prefill-decode-line-5'),1],[byId('prefill-decode-line-2'),1]],900)}
+    if(step===6){highlight(['prefill-decode-frame-prefill','prefill-decode-frame-decode']);token.hide()}
   },3600);
 });
 
-safe('cond',()=>{
-  const root=$('#f-cond');
-  const W=['MainWorkloadReady','PrefillWorkloadReady','ScalingReady','PVCEvictorReady'];
-  const R=['GatewaysReady','HTTPRoutesReady','InferencePoolReady','SchedulerWorkloadReady','TokenizerReady'];
-  const BASE={PresetsCombined:'t',MainWorkloadReady:'t',PrefillWorkloadReady:'u',ScalingReady:'u',PVCEvictorReady:'u',GatewaysReady:'t',HTTPRoutesReady:'t',InferencePoolReady:'t',SchedulerWorkloadReady:'t',TokenizerReady:'u'};
-  const F=(r,m)=>({s:'f',r:r,m:m});
-  const STOP=F('Stopped','Service is stopped');
-  const SC={
-    ok:{},
-    dl:{MainWorkloadReady:F('MinimumReplicasUnavailable','Deployment does not have minimum availability.')},
-    epp:{SchedulerWorkloadReady:F('ProgressDeadlineExceeded','ReplicaSet "qwen3-kserve-router-scheduler-6b9d" has timed out progressing.')},
-    cfg:{PresetsCombined:F('ConfigNotFound','LLMInferenceServiceConfig "team-gpu-defaults" not found')},
-    gw:{GatewaysReady:F('GatewaysNotReady','The following Gateways are not ready: [kserve/kserve-ingress-gateway]')},
+safe('conditions',()=>{
+  const root=query('#figure-conditions');
+  const WORKLOAD_CONDITIONS=['MainWorkloadReady','PrefillWorkloadReady','ScalingReady','PVCEvictorReady'];
+  const ROUTER_CONDITIONS=['GatewaysReady','HTTPRoutesReady','InferencePoolReady','SchedulerWorkloadReady','TokenizerReady'];
+  const BASE={PresetsCombined:'true',MainWorkloadReady:'true',PrefillWorkloadReady:'unset',ScalingReady:'unset',PVCEvictorReady:'unset',GatewaysReady:'true',HTTPRoutesReady:'true',InferencePoolReady:'true',SchedulerWorkloadReady:'true',TokenizerReady:'unset'};
+  const failed=(reason,message)=>({status:'false',reason:reason,message:message});
+  const STOP=failed('Stopped','Service is stopped');
+  const SCENARIOS={
+    healthy:{},
+    downloading:{MainWorkloadReady:failed('MinimumReplicasUnavailable','Deployment does not have minimum availability.')},
+    endpointPickerFailing:{SchedulerWorkloadReady:failed('ProgressDeadlineExceeded','ReplicaSet "qwen3-kserve-router-scheduler-6b9d" has timed out progressing.')},
+    configurationMissing:{PresetsCombined:failed('ConfigNotFound','LLMInferenceServiceConfig "team-gpu-defaults" not found')},
+    gatewayNotReady:{GatewaysReady:failed('GatewaysNotReady','The following Gateways are not ready: [kserve/kserve-ingress-gateway]')},
     stop:{MainWorkloadReady:STOP,GatewaysReady:STOP,HTTPRoutesReady:STOP,InferencePoolReady:STOP,SchedulerWorkloadReady:STOP}
   };
-  let st={};
-  const load=k=>{st={};for(const n in BASE)st[n]={s:BASE[n],r:'',m:''};for(const n in SC[k])st[n]=Object.assign({},SC[k][n])};
-  const roll=ks=>{for(const k of ks)if(st[k].s==='f')return{s:'f',r:st[k].r,m:st[k].m};return{s:'t',r:'',m:''}};
-  const why=$('#why',root);const btns=$$('.seg button',root);
+  let states={};
+  const load=scenario=>{states={};for(const name in BASE)states[name]={status:BASE[name],reason:'',message:''};for(const name in SCENARIOS[scenario])states[name]=Object.assign({},SCENARIOS[scenario][name])};
+  const roll=names=>{for(const name of names)if(states[name].status==='false')return{status:'false',reason:states[name].reason,message:states[name].message};return{status:'true',reason:'',message:''}};
+  const why=query('#why',root);const buttons=queryAll('.segmented-control button',root);
   function paint(){
-    const w=roll(W),r=roll(R);
-    let ready={s:'t',r:'',m:''};
-    for(const c of [st.PresetsCombined,w,r])if(c.s==='f')ready=c;
-    const all=Object.assign({},st,{WorkloadsReady:w,RouterReady:r,Ready:ready});
-    for(const n in all){
-      const el=$('[data-c="'+n+'"]',root);if(!el)continue;
-      const c=all[n];const was=el.dataset.st;el.dataset.st=c.s;
-      el.classList.remove('t','f','u');el.classList.add(c.s);
-      $('.s',el).textContent=c.s==='t'?'True':c.s==='f'?'False':'未設定';
-      $('.r',el).textContent=c.s==='f'?c.r:'';
-      if(was&&was!==c.s&&!RM){el.classList.remove('ping');void el.offsetWidth;el.classList.add('ping')}
+    const workloads=roll(WORKLOAD_CONDITIONS),router=roll(ROUTER_CONDITIONS);
+    let ready={status:'true',reason:'',message:''};
+    for(const condition of [states.PresetsCombined,workloads,router])if(condition.status==='false')ready=condition;
+    const all=Object.assign({},states,{WorkloadsReady:workloads,RouterReady:router,Ready:ready});
+    for(const name in all){
+      const element=query('[data-condition="'+name+'"]',root);if(!element)continue;
+      const condition=all[name];const was=element.dataset.state;element.dataset.state=condition.status;
+      element.classList.remove('true','false','unset');element.classList.add(condition.status);
+      query('.status',element).textContent=condition.status==='true'?'True':condition.status==='false'?'False':'未設定';
+      query('.reason',element).textContent=condition.status==='false'?condition.reason:'';
+      if(was&&was!==condition.status&&!reducedMotion){element.classList.remove('ping');void element.offsetWidth;element.classList.add('ping')}
     }
-    why.textContent=ready.s==='t'?'Ready=True：三個上層 condition 都是 True。':'Ready=False　reason: '+ready.r+'　message: '+ready.m;
+    why.textContent=ready.status==='true'?'Ready=True：三個上層 condition 都是 True。':'Ready=False　reason: '+ready.reason+'　message: '+ready.message;
   }
-  btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));load(b.dataset.sc);paint()}));
-  $$('button.nd',root).forEach(b=>b.addEventListener('click',()=>{
-    const n=b.dataset.c;const c=st[n];
-    if(c.s==='t')st[n]={s:'f',r:'ExampleFailure',m:'在圖上手動設為 False'};
-    else if(c.s==='f')st[n]={s:'u',r:'',m:''};
-    else st[n]={s:'t',r:'',m:''};
-    btns.forEach(x=>x.setAttribute('aria-pressed','false'));
+  buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(other=>other.setAttribute('aria-pressed',other===button?'true':'false'));load(button.dataset.scenario);paint()}));
+  queryAll('button.tree-node',root).forEach(button=>button.addEventListener('click',()=>{
+    const name=button.dataset.condition;const condition=states[name];
+    if(condition.status==='true')states[name]={status:'false',reason:'ExampleFailure',message:'在圖上手動設為 False'};
+    else if(condition.status==='false')states[name]={status:'unset',reason:'',message:''};
+    else states[name]={status:'true',reason:'',message:''};
+    buttons.forEach(other=>other.setAttribute('aria-pressed','false'));
     paint();
   }));
-  btns[0].setAttribute('aria-pressed','true');load('ok');paint();
+  buttons[0].setAttribute('aria-pressed','true');load('healthy');paint();
 });
 
-safe('rg',()=>{
-  const root=$('#f-rg');const dg=$('#rg-dots',root);
-  const NS='http://www.w3.org/2000/svg';
-  const M=[{n:'qwen3-v1',w:80,stop:false,y:60},{n:'qwen3-v2',w:20,stop:false,y:150},{n:'qwen3-v3',w:40,stop:true,y:240}];
-  const hist=[];let dots=[];let live=false,raf=0,last=0;
+safe('routing-group',()=>{
+  const root=query('#figure-routing-group');const dotGroup=query('#routing-group-dots',root);
+  const SVG_NAMESPACE='http://www.w3.org/2000/svg';
+  const MEMBERS=[{name:'qwen3-v1',weight:80,stop:false,y:60},{name:'qwen3-v2',weight:20,stop:false,y:150},{name:'qwen3-v3',weight:40,stop:true,y:240}];
+  const pickHistory=[];let dots=[];let live=false,animationFrame=0,lastSpawn=0;
   function yaml(){
-    const el=M.filter(m=>!m.stop&&m.w>0);
-    $('#rg-y',root).textContent='# 每個成員自己的 HTTPRoute 都帶這組 backendRefs\nbackendRefs:'+(el.length?'\n'+el.map(m=>'- group: inference.networking.k8s.io\n  kind: InferencePool\n  name: '+m.n+'-inference-pool\n  port: 8000\n  weight: '+m.w).join('\n'):' []   # 沒有可路由的成員');
+    const eligible=MEMBERS.filter(member=>!member.stop&&member.weight>0);
+    query('#routing-group-yaml',root).textContent='# 每個成員自己的 HTTPRoute 都帶這組 backendRefs\nbackendRefs:'+(eligible.length?'\n'+eligible.map(member=>'- group: inference.networking.k8s.io\n  kind: InferencePool\n  name: '+member.name+'-inference-pool\n  port: 8000\n  weight: '+member.weight).join('\n'):' []   # 沒有可路由的成員');
   }
   function shares(){
-    const tot=M.reduce((a,m)=>a+(m.stop?0:m.w),0);
-    M.forEach((m,k)=>{
-      const exp=tot&&!m.stop?Math.round(m.w*100/tot):0;
-      const got=hist.length>=20?Math.round(hist.filter(x=>x===k).length*100/hist.length):exp;
-      $('#rg-s'+k,root).textContent=m.stop?'已 stop：不在 backendRefs':'權重 '+m.w+' · 預期 '+exp+'% · 實際 '+(RM?exp:got)+'%';
-      const on=!m.stop&&m.w>0;
-      $('#rg-b'+k,root).classList.toggle('hl',on);$('#rg-l'+k,root).classList.toggle('hl',on);
+    const total=MEMBERS.reduce((sum,member)=>sum+(member.stop?0:member.weight),0);
+    MEMBERS.forEach((member,memberIndex)=>{
+      const expected=total&&!member.stop?Math.round(member.weight*100/total):0;
+      const actual=pickHistory.length>=20?Math.round(pickHistory.filter(picked=>picked===memberIndex).length*100/pickHistory.length):expected;
+      query('#routing-group-share-'+memberIndex,root).textContent=member.stop?'已 stop：不在 backendRefs':'權重 '+member.weight+' · 預期 '+expected+'% · 實際 '+(reducedMotion?expected:actual)+'%';
+      const active=!member.stop&&member.weight>0;
+      query('#routing-group-box-'+memberIndex,root).classList.toggle('highlight',active);query('#routing-group-line-'+memberIndex,root).classList.toggle('highlight',active);
     });
   }
-  function spawn(t){
-    const el=[];M.forEach((m,k)=>{if(!m.stop&&m.w>0)el.push(k)});
-    const tot=el.reduce((a,k)=>a+M[k].w,0);if(!tot)return;
-    let r=Math.random()*tot,pick=el[el.length-1];
-    for(const k of el){if(r<M[k].w){pick=k;break}r-=M[k].w}
-    const c=document.createElementNS(NS,'circle');c.setAttribute('r','5');c.setAttribute('class','dot');c.setAttribute('cx','150');c.setAttribute('cy','150');dg.appendChild(c);
-    dots.push({c:c,k:pick,t0:t});hist.push(pick);if(hist.length>240)hist.shift();
+  function spawn(time){
+    const eligible=[];MEMBERS.forEach((member,memberIndex)=>{if(!member.stop&&member.weight>0)eligible.push(memberIndex)});
+    const total=eligible.reduce((sum,memberIndex)=>sum+MEMBERS[memberIndex].weight,0);if(!total)return;
+    let remaining=Math.random()*total,pick=eligible[eligible.length-1];
+    for(const memberIndex of eligible){if(remaining<MEMBERS[memberIndex].weight){pick=memberIndex;break}remaining-=MEMBERS[memberIndex].weight}
+    const circle=document.createElementNS(SVG_NAMESPACE,'circle');circle.setAttribute('r','5');circle.setAttribute('class','dot');circle.setAttribute('cx','150');circle.setAttribute('cy','150');dotGroup.appendChild(circle);
+    dots.push({circle:circle,member:pick,startTime:time});pickHistory.push(pick);if(pickHistory.length>240)pickHistory.shift();
   }
-  function frame(t){
-    if(!live){raf=0;return}
-    if(t-last>130){spawn(t);last=t;if(hist.length%5===0)shares()}
-    dots=dots.filter(d=>{const p=(t-d.t0)/1000;if(p>=1){d.c.remove();return false}const y=M[d.k].y;d.c.setAttribute('cx',(150+380*p).toFixed(1));d.c.setAttribute('cy',(150+(y-150)*p).toFixed(1));return true});
-    raf=requestAnimationFrame(frame);
+  function frame(time){
+    if(!live){animationFrame=0;return}
+    if(time-lastSpawn>130){spawn(time);lastSpawn=time;if(pickHistory.length%5===0)shares()}
+    dots=dots.filter(dot=>{const progress=(time-dot.startTime)/1000;if(progress>=1){dot.circle.remove();return false}const y=MEMBERS[dot.member].y;dot.circle.setAttribute('cx',(150+380*progress).toFixed(1));dot.circle.setAttribute('cy',(150+(y-150)*progress).toFixed(1));return true});
+    animationFrame=requestAnimationFrame(frame);
   }
-  M.forEach((m,k)=>{
-    const w=$('#rg-w'+k,root),x=$('#rg-x'+k,root);
-    w.addEventListener('input',()=>{m.w=+w.value;hist.length=0;yaml();shares()});
-    x.addEventListener('change',()=>{m.stop=x.checked;hist.length=0;yaml();shares()});
+  MEMBERS.forEach((member,memberIndex)=>{
+    const weightInput=query('#routing-group-weight-'+memberIndex,root),stopInput=query('#routing-group-stop-'+memberIndex,root);
+    weightInput.addEventListener('input',()=>{member.weight=+weightInput.value;pickHistory.length=0;yaml();shares()});
+    stopInput.addEventListener('change',()=>{member.stop=stopInput.checked;pickHistory.length=0;yaml();shares()});
   });
   yaml();shares();
-  if(!RM&&'IntersectionObserver' in window){const rgIO=new IntersectionObserver(es=>{for(const en of es){live=en.isIntersecting;if(live&&!raf)raf=requestAnimationFrame(frame)}},{threshold:.2});rgIO.observe(root)}
+  if(!reducedMotion&&'IntersectionObserver' in window){const routingGroupIntersectionObserver=new IntersectionObserver(entries=>{for(const entry of entries){live=entry.isIntersecting;if(live&&!animationFrame)animationFrame=requestAnimationFrame(frame)}},{threshold:.2});routingGroupIntersectionObserver.observe(root)}
 });
 
-safe('kv',()=>{
-  const root=$('#f-kv');
-  const CAP={g:8,c:8,d:6};
-  const R=(a,b)=>Array.from({length:b-a+1},(_,k)=>a+k);
-  const S=[
-    {g:R(1,8),c:[],d:[]},
-    {g:R(5,12),c:R(1,4),d:[]},
-    {g:R(13,20),c:R(5,12),d:R(1,4)},
-    {g:R(15,22),c:R(7,14),d:R(1,6),gone:[1,2]},
-    {g:R(16,22).concat([9]),c:R(8,15),d:R(3,7),hit:9}
+safe('key-value-cache',()=>{
+  const root=query('#figure-key-value-cache');
+  const CAPACITY={gpu:8,cpu:8,disk:6};
+  const range=(first,last)=>Array.from({length:last-first+1},(_,offset)=>first+offset);
+  const STATES=[
+    {gpu:range(1,8),cpu:[],disk:[]},
+    {gpu:range(5,12),cpu:range(1,4),disk:[]},
+    {gpu:range(13,20),cpu:range(5,12),disk:range(1,4)},
+    {gpu:range(15,22),cpu:range(7,14),disk:range(1,6),gone:[1,2]},
+    {gpu:range(16,22).concat([9]),cpu:range(8,15),disk:range(3,7),hit:9}
   ];
-  const EV=['','較舊的 #1 到 #4 搬到 CPU','#5 到 #12 擠到 CPU，CPU 再把 #1 到 #4 推到磁碟','磁碟層滿了：evictor 刪除 #1、#2','#9 從 CPU 載回 GPU，省下重算 prefill'];
-  let prev=null;
-  stepper(root,i=>{
-    const s=S[i];
-    for(const t of ['g','c','d']){
-      const had=new Set(prev?prev[t]:[]);
-      let h='';
-      for(let k=0;k<CAP[t];k++){
-        const v=s[t][k];
-        if(v==null){h+='<span class="sl"></span>';continue}
-        const cls=['sl','b'];
-        if(prev&&!had.has(v)&&!RM)cls.push('nw');
-        if(t==='d'&&s.gone&&s.gone.includes(v))cls.push('gone');
-        if(s.hit===v&&t!=='d')cls.push('hit');
-        h+='<span class="'+cls.join(' ')+'">#'+v+'</span>';
+  const EVENTS=['','較舊的 #1 到 #4 搬到 CPU','#5 到 #12 擠到 CPU，CPU 再把 #1 到 #4 推到磁碟','磁碟層滿了：evictor 刪除 #1、#2','#9 從 CPU 載回 GPU，省下重算 prefill'];
+  let previous=null;
+  stepper(root,step=>{
+    const state=STATES[step];
+    for(const tier of ['gpu','cpu','disk']){
+      const had=new Set(previous?previous[tier]:[]);
+      let html='';
+      for(let slotIndex=0;slotIndex<CAPACITY[tier];slotIndex++){
+        const block=state[tier][slotIndex];
+        if(block==null){html+='<span class="slot"></span>';continue}
+        const classes=['slot','filled'];
+        if(previous&&!had.has(block)&&!reducedMotion)classes.push('new');
+        if(tier==='disk'&&state.gone&&state.gone.includes(block))classes.push('gone');
+        if(state.hit===block&&tier!=='disk')classes.push('hit');
+        html+='<span class="'+classes.join(' ')+'">#'+block+'</span>';
       }
-      const box=$('#kv-'+t,root);box.style.gridTemplateColumns='repeat(8,minmax(0,1fr))';box.innerHTML=h;
-      const used=s[t].length-(t==='d'&&s.gone?s.gone.length:0);
-      $('#kv-'+t+'n',root).textContent=used+' / '+CAP[t]+' blocks';
+      const box=query('#key-value-cache-'+tier,root);box.style.gridTemplateColumns='repeat(8,minmax(0,1fr))';box.innerHTML=html;
+      const used=state[tier].length-(tier==='disk'&&state.gone?state.gone.length:0);
+      query('#key-value-cache-'+tier+'-count',root).textContent=used+' / '+CAPACITY[tier]+' blocks';
     }
-    $('#kv-ev',root).textContent=EV[i];
-    prev=s;
+    query('#key-value-cache-event',root).textContent=EVENTS[step];
+    previous=state;
   },3600);
 });
 }
